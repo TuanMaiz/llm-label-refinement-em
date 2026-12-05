@@ -1,0 +1,13 @@
+{
+  "commit": "8f947a1458a18ff46b945fa7d9d60936a5dd9cf8",
+  "gpu": "NVIDIA L4",
+  "precision": "fp16",
+  "seed": "42",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "packages": {
+    "transformers": "4.57.6",
+    "peft": "0.21.2",
+    "accelerate": "1.15.0"
+  }
+}

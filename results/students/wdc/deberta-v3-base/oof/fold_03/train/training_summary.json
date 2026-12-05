@@ -1,0 +1,268 @@
+{
+  "student_id": "deberta-v3-base-wdc",
+  "model_name": "microsoft/deberta-v3-base",
+  "model_revision": null,
+  "architecture": "cross_encoder",
+  "student_config": "configs/students/deberta_v3_base_wdc.json",
+  "train_targets": "data/cache/wdc_products/oof/majority-3fold/fold_03/train.jsonl",
+  "validation_targets": "data/cache/wdc_products/oof/majority-3fold/fold_03/val.jsonl",
+  "output_dir": "outputs/uncertainty_refinement/students/wdc/deberta-v3-base/oof/fold_03/train",
+  "train_rows": 1334,
+  "validation_rows": 333,
+  "batch_size": 16,
+  "gradient_accumulation_steps": 1,
+  "effective_batch_size": 16,
+  "validation_batch_size": 64,
+  "num_epochs": 10,
+  "learning_rate": 0.0002,
+  "weight_decay": 0.01,
+  "warmup_steps_requested": 0,
+  "warmup_ratio": 0.1,
+  "warmup_steps": 84,
+  "max_input_length": 512,
+  "input_truncation": true,
+  "max_target_length": null,
+  "seed": 42,
+  "early_stopping_patience": 3,
+  "checkpoint_metric": "macro_f1",
+  "best_validation_loss": 0.1408245529498424,
+  "best_validation_macro_f1": null,
+  "best_validation_match_f1": null,
+  "decision_threshold": 0.09512428939342499,
+  "classifier_head_epochs": null,
+  "classifier_head_learning_rate": null,
+  "classifier_encoder_learning_rate": null,
+  "classifier_unfreeze_last_n_layers": null,
+  "classifier_unfrozen_encoder_layers": null,
+  "classification_pair_truncation": null,
+  "reranker_instruction": null,
+  "reranker_positive_token": null,
+  "reranker_negative_token": null,
+  "fine_tuning_method": "lora",
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.05,
+  "lora_target_modules": [
+    "query_proj",
+    "key_proj",
+    "value_proj",
+    "attention.output.dense"
+  ],
+  "gradient_checkpointing": false,
+  "checkpoint_manifest": {
+    "schema_version": 1,
+    "model_name": "microsoft/deberta-v3-base",
+    "model_revision": null,
+    "fine_tuning_method": "lora",
+    "adapter_checkpoint": "best_adapter",
+    "merged_checkpoint": "best_model",
+    "decision_threshold": "best_model/decision_threshold.json",
+    "standalone_merged_model": true,
+    "modules_to_save": [
+      "classifier",
+      "pooler",
+      "score",
+      "pre_classifier"
+    ],
+    "directories": [
+      "best_adapter",
+      "best_model"
+    ],
+    "files": [
+      {
+        "path": "best_adapter/README.md",
+        "size_bytes": 5174,
+        "sha256": "5fb1c520bd3767c3c6f7653c0aa0c2560bf1593fb79e51e958c9e67f7b73b646"
+      },
+      {
+        "path": "best_adapter/adapter_config.json",
+        "size_bytes": 1246,
+        "sha256": "21e53eb0e7dbadbbdfa6e4b6517c71ee44935be12a63304293039ae644db1805"
+      },
+      {
+        "path": "best_adapter/adapter_model.safetensors",
+        "size_bytes": 4742256,
+        "sha256": "3ed0ca4515d5bf69bcb7151f6f199fa59589b29a9e9b0075a429c7707cab0491"
+      },
+      {
+        "path": "best_adapter/added_tokens.json",
+        "size_bytes": 23,
+        "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+      },
+      {
+        "path": "best_adapter/decision_threshold.json",
+        "size_bytes": 677,
+        "sha256": "ab0dca0a73a3bb0154b796e0cf31074a382e49d62802dfeb34632f5568ee49a3"
+      },
+      {
+        "path": "best_adapter/special_tokens_map.json",
+        "size_bytes": 286,
+        "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+      },
+      {
+        "path": "best_adapter/spm.model",
+        "size_bytes": 2464616,
+        "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+      },
+      {
+        "path": "best_adapter/tokenizer.json",
+        "size_bytes": 8656722,
+        "sha256": "b10b7a38aab2e62572ac50a805095f1fb9d7096d9a9384f5ca2d9b4457c84b33"
+      },
+      {
+        "path": "best_adapter/tokenizer_config.json",
+        "size_bytes": 1315,
+        "sha256": "e6c4c771911c211618a2d46488dc7e9e499f051773cd4ff4faeca6fe55fdf569"
+      },
+      {
+        "path": "best_model/added_tokens.json",
+        "size_bytes": 23,
+        "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+      },
+      {
+        "path": "best_model/config.json",
+        "size_bytes": 960,
+        "sha256": "b99631ce91b17eae8f44d2e565928d13a12e224c05530c0c1ba3a448937cb9b4"
+      },
+      {
+        "path": "best_model/decision_threshold.json",
+        "size_bytes": 677,
+        "sha256": "ab0dca0a73a3bb0154b796e0cf31074a382e49d62802dfeb34632f5568ee49a3"
+      },
+      {
+        "path": "best_model/model.safetensors",
+        "size_bytes": 737719272,
+        "sha256": "7389fdf6b8c450c1556ff5371a242228434b6668cf0c15a7afa18cd84b070f78"
+      },
+      {
+        "path": "best_model/special_tokens_map.json",
+        "size_bytes": 286,
+        "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+      },
+      {
+        "path": "best_model/spm.model",
+        "size_bytes": 2464616,
+        "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+      },
+      {
+        "path": "best_model/tokenizer.json",
+        "size_bytes": 8656722,
+        "sha256": "b10b7a38aab2e62572ac50a805095f1fb9d7096d9a9384f5ca2d9b4457c84b33"
+      },
+      {
+        "path": "best_model/tokenizer_config.json",
+        "size_bytes": 1315,
+        "sha256": "e6c4c771911c211618a2d46488dc7e9e499f051773cd4ff4faeca6fe55fdf569"
+      }
+    ]
+  },
+  "precision_requested": "fp32",
+  "precision": "fp32",
+  "torch_version": "2.14.1+cu132",
+  "transformers_version": "4.57.6",
+  "cuda_version": "13.2",
+  "cuda_device_name": "NVIDIA L40",
+  "training_wall_seconds": 459.2100617317483,
+  "training_gpu_hours": 0.1275583504810412,
+  "training_time_scope": "trainer.train, including epoch validation and checkpointing; excluding model loading and dataset tokenization",
+  "training_action_wall_seconds": 469.60008378792554,
+  "training_action_time_scope": "train_configured_student through merged-checkpoint finalization; excluding summary serialization",
+  "completed_epochs": 9,
+  "truncation": {
+    "train": {
+      "pairs": 1334,
+      "records": 2668,
+      "capped_values": {
+        "description": 476
+      },
+      "capped_value_share_of_records": {
+        "description": 0.17841079460269865
+      },
+      "removed_value_tokens": {
+        "description": 105095
+      },
+      "pairs_over_limit_after_caps": 0,
+      "longest_pair_after_caps": 399
+    },
+    "validation": {
+      "pairs": 333,
+      "records": 666,
+      "capped_values": {
+        "description": 144
+      },
+      "capped_value_share_of_records": {
+        "description": 0.21621621621621623
+      },
+      "removed_value_tokens": {
+        "description": 36444
+      },
+      "pairs_over_limit_after_caps": 0,
+      "longest_pair_after_caps": 385
+    },
+    "field_token_caps": {
+      "description": 128
+    },
+    "max_input_length": 512
+  },
+  "best_epoch": 6,
+  "resumed_after_epochs": [],
+  "optimizer_steps": 756,
+  "planned_optimizer_steps": 840,
+  "history": {
+    "train_loss": [
+      0.5499257622730165,
+      0.45470671852429706,
+      0.27574645976225537,
+      0.20137883325861322,
+      0.1480198059497135,
+      0.11927971420144397,
+      0.0985484505931492,
+      0.08254135850403968,
+      0.06689111363569585
+    ],
+    "val_loss": [
+      0.5008210937182108,
+      0.2768088418084222,
+      0.17248200466324975,
+      0.1364015954750794,
+      0.14018237295451466,
+      0.1408245529498424,
+      0.14944151424251878,
+      0.2200545533909812,
+      0.2073330638577809
+    ],
+    "val_macro_f1": [
+      0.5559244126659857,
+      0.82977468444025,
+      0.9108141887870491,
+      0.9244126659856997,
+      0.9419725836431228,
+      0.9426521239954075,
+      0.9268774703557312,
+      0.9186040195545899,
+      0.9244126659856997
+    ],
+    "val_same_f1": [
+      0.2878787878787879,
+      0.7346938775510203,
+      0.8548387096774194,
+      0.8787878787878788,
+      0.90625,
+      0.9076923076923077,
+      0.8840579710144927,
+      0.8714285714285714,
+      0.8787878787878788
+    ],
+    "val_decision_threshold": [
+      0.16328802704811096,
+      0.5683949291706085,
+      0.4801812469959259,
+      0.33571091294288635,
+      0.13572166860103607,
+      0.09512428939342499,
+      0.058267295360565186,
+      0.012105961330235004,
+      0.03166388347744942
+    ]
+  }
+}

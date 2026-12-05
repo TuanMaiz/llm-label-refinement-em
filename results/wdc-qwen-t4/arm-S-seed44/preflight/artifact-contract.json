@@ -1,0 +1,57 @@
+{
+  "fields": {
+    "expected_gpu": "Tesla T4",
+    "precision": "fp16",
+    "seed": "44",
+    "stage": "wdc_treatment_arm_S",
+    "train_rows": "2500",
+    "validation_rows": "2500"
+  },
+  "files": {
+    "audit": {
+      "path": "/content/drive/MyDrive/thesis-colab/wdc-t4/arm-S-seed44/preflight/input-length-audit.json",
+      "sha256": "e73a1241771e6b0695c21134f6fdda72a69212df3e6127dbbb04a5d91129c9b9"
+    },
+    "backend": {
+      "path": "models/generative_reranker_student.py",
+      "sha256": "2c66c4aa3aa81225ef1fe308877889a7f2923497f4ad32eb4511e3091b5ce009"
+    },
+    "config_loader": {
+      "path": "models/student_config.py",
+      "sha256": "7825014b04f93026b7c0d488ed68c71acaca8266c0efbb06c8cfa8959f05237b"
+    },
+    "evaluator": {
+      "path": "experiments/evaluate_student.py",
+      "sha256": "0d02282941a91b087b23c51f99b23447feb4cd8bc3e138479bbe2a1c5a42e55f"
+    },
+    "manifest": {
+      "path": "data/cache/wdc_products/refinement/soft-target-S/manifest.json",
+      "sha256": "7e02cf1b1fff94e10b03c5af54ea1199fd66d7bc59ecc79707b37c45b492f49a"
+    },
+    "runner": {
+      "path": "scripts/run_wdc_qwen_treatment_arms.sh",
+      "sha256": "84d0767fcb1a7ccf793dc8acef10bb303886b41d93c7963fd302fce1682111cd"
+    },
+    "runtime": {
+      "path": "/content/drive/MyDrive/thesis-colab/wdc-t4/arm-S-seed44/preflight/runtime.json",
+      "sha256": "190660412660e494f77c60bb5c061d40b16c006002f4f177ff22209dff7cca69"
+    },
+    "student_config": {
+      "path": "configs/students/qwen3_reranker_0_6b.json",
+      "sha256": "bc0a20186bafef993f6516d34bfde245c9798429ef5bcfc2a34ce0b0612bc02e"
+    },
+    "train": {
+      "path": "data/cache/wdc_products/refinement/soft-target-S/train.jsonl",
+      "sha256": "ede88b9e678bfbffaaae3cd69512c7965865b0e0bd1f6587ef0ea6483a1fe873"
+    },
+    "trainer": {
+      "path": "experiments/train_student.py",
+      "sha256": "e01c4561d82b89bcc513f61a9da95165c9eaaacef28de6210f92a19dd204755c"
+    },
+    "validation": {
+      "path": "data/cache/wdc_products/serialized/validation.jsonl",
+      "sha256": "488db1a4623fd3b1fd55d62b7911494f66cfe5a47c70e22e2a194ace9ab62999"
+    }
+  },
+  "schema_version": 1
+}

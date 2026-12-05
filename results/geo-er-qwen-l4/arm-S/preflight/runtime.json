@@ -1,0 +1,16 @@
+{
+  "commit": "8c1f5a8e20f83e75c6ef1b1d4fa7407187013b0a",
+  "arm": "S",
+  "seed": "42",
+  "gpu": "NVIDIA L4",
+  "precision": "fp16",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "train_rows": 2500,
+  "validation_rows": 999,
+  "packages": {
+    "transformers": "4.57.6",
+    "peft": "0.21.2",
+    "accelerate": "1.15.0"
+  }
+}

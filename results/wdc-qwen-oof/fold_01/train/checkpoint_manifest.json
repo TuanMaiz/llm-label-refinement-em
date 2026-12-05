@@ -1,0 +1,126 @@
+{
+  "adapter_checkpoint": "best_adapter",
+  "decision_threshold": "best_model/decision_threshold.json",
+  "directories": [
+    "best_adapter",
+    "best_model"
+  ],
+  "files": [
+    {
+      "path": "best_adapter/README.md",
+      "sha256": "b802a19fddfed2bf3aead213a093a5ea0270a6800876bb55cba554129011405b",
+      "size_bytes": 5202
+    },
+    {
+      "path": "best_adapter/adapter_config.json",
+      "sha256": "404625510f1cf8d75141de59f2c3e24864445fe1cc47bc11238a1fb0299e08bf",
+      "size_bytes": 1130
+    },
+    {
+      "path": "best_adapter/adapter_model.safetensors",
+      "sha256": "44b272b152063f61d55062783d15f9a71c8f17a97e3d888f79c5308c51a094ef",
+      "size_bytes": 9204512
+    },
+    {
+      "path": "best_adapter/added_tokens.json",
+      "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+      "size_bytes": 707
+    },
+    {
+      "path": "best_adapter/chat_template.jinja",
+      "sha256": "6f682162495ec5b39fd9005c01b6aa2a74669379fe967039f1e2cbbe8752369d",
+      "size_bytes": 741
+    },
+    {
+      "path": "best_adapter/decision_threshold.json",
+      "sha256": "89aed2c5ad46b921062e7c9351e1d10ba98298e35a31eb08bb40521cbdd5ca26",
+      "size_bytes": 688
+    },
+    {
+      "path": "best_adapter/merges.txt",
+      "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+      "size_bytes": 1671853
+    },
+    {
+      "path": "best_adapter/special_tokens_map.json",
+      "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+      "size_bytes": 613
+    },
+    {
+      "path": "best_adapter/tokenizer.json",
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "size_bytes": 11422654
+    },
+    {
+      "path": "best_adapter/tokenizer_config.json",
+      "sha256": "ffe7b045351d007df591529681cad1b162859afaa83abc082da65c7e8eb994da",
+      "size_bytes": 5430
+    },
+    {
+      "path": "best_adapter/vocab.json",
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "size_bytes": 2776833
+    },
+    {
+      "path": "best_model/added_tokens.json",
+      "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+      "size_bytes": 707
+    },
+    {
+      "path": "best_model/chat_template.jinja",
+      "sha256": "6f682162495ec5b39fd9005c01b6aa2a74669379fe967039f1e2cbbe8752369d",
+      "size_bytes": 741
+    },
+    {
+      "path": "best_model/config.json",
+      "sha256": "7c9c7f844bf47a957a2d5b59915f06cca424c9dc5d1a8f3cb8cbc295aa736ae9",
+      "size_bytes": 1385
+    },
+    {
+      "path": "best_model/decision_threshold.json",
+      "sha256": "89aed2c5ad46b921062e7c9351e1d10ba98298e35a31eb08bb40521cbdd5ca26",
+      "size_bytes": 688
+    },
+    {
+      "path": "best_model/generation_config.json",
+      "sha256": "64d86df2173901c58389974bde21f7d2ab9eb7d79f35a337753329d39cf265c0",
+      "size_bytes": 214
+    },
+    {
+      "path": "best_model/merges.txt",
+      "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+      "size_bytes": 1671853
+    },
+    {
+      "path": "best_model/model.safetensors",
+      "sha256": "e399737427632677684dd208a7e298e0244af62adbe30098b3d6fb6373a6d82e",
+      "size_bytes": 2383141336
+    },
+    {
+      "path": "best_model/special_tokens_map.json",
+      "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+      "size_bytes": 613
+    },
+    {
+      "path": "best_model/tokenizer.json",
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "size_bytes": 11422654
+    },
+    {
+      "path": "best_model/tokenizer_config.json",
+      "sha256": "ffe7b045351d007df591529681cad1b162859afaa83abc082da65c7e8eb994da",
+      "size_bytes": 5430
+    },
+    {
+      "path": "best_model/vocab.json",
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "size_bytes": 2776833
+    }
+  ],
+  "fine_tuning_method": "lora",
+  "merged_checkpoint": "best_model",
+  "model_name": "Qwen/Qwen3-Reranker-0.6B",
+  "model_revision": null,
+  "schema_version": 1,
+  "standalone_merged_model": true
+}

@@ -1,0 +1,40 @@
+{
+  "artifact_type": "wdc_qwen_oof_predictions",
+  "class_mapping": {
+    "match": 1,
+    "non_match": 0
+  },
+  "dataset_id": "geo_er_pit",
+  "folds": {
+    "fold_01": {
+      "metrics_sha256": "1cfcdfa1e5666453f41cd9ba5ca07e44a989ad25c86748c90c5f0d4ff9a1752c",
+      "prediction_rows": 834,
+      "predictions_sha256": "c4b907c815b705ad0c00a685f91a009f6c1d7c759ab1c76a0b54502e0c8511d8"
+    },
+    "fold_02": {
+      "metrics_sha256": "7249a172e6d52a1407eadbd868a92d5d2b00174920f87ac8463052900ffecd89",
+      "prediction_rows": 834,
+      "predictions_sha256": "be3d4b83068c9e0dff071183898ad3db0577780656a02639491b425221c34307"
+    },
+    "fold_03": {
+      "metrics_sha256": "d3e0e476da477c68b8f6ad16ab6800cf512c72d2ddd91ae27a6a8be9378d8c52",
+      "prediction_rows": 832,
+      "predictions_sha256": "c96ba9f371b55723b98c15ac962aa924a24f960b4628cb76d243fb6848913097"
+    }
+  },
+  "hidden_gold_accessed": false,
+  "official_test_accessed": false,
+  "official_validation_accessed": false,
+  "output": {
+    "path": "outputs/uncertainty_refinement/students/geo_er_pit/roberta-base/oof/oof_predictions.csv",
+    "sha256": "cc1a7c1c264f378e1aa1fb9ac9d4635bb6c8ab2fed577a254d19f309779dc91a"
+  },
+  "probability_column_order": [
+    "non_match_probability",
+    "match_probability"
+  ],
+  "row_count": 2500,
+  "schema_version": 1,
+  "source_fold_manifest_sha256": "2ab63cfc48fad577df8f8bd41e68946db8e37e2cd3586fab797f72fdb95d2665",
+  "student_id": "roberta-base"
+}

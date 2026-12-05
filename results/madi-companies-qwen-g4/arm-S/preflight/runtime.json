@@ -1,0 +1,16 @@
+{
+  "commit": "4983fa8a31f4e3755b50a753d3811d73cd3e88d1",
+  "arm": "S",
+  "seed": "42",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "precision": "fp16",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "train_rows": 1968,
+  "validation_rows": 948,
+  "packages": {
+    "transformers": "4.57.6",
+    "peft": "0.21.2",
+    "accelerate": "1.15.0"
+  }
+}

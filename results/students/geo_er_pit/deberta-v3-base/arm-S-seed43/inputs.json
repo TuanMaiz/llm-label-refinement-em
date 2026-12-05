@@ -1,0 +1,20 @@
+{
+  "arm": "S",
+  "seed": 43,
+  "student": "deberta-v3-base",
+  "dataset": "geo_er_pit",
+  "student_config": "configs/students/deberta_v3_base.json",
+  "train": "data/cache/geo_er/geo-er-osm-fsq-pit-83063f7/refinement/soft-target-S-deberta-v3-base/train.jsonl",
+  "manifest": "data/cache/geo_er/geo-er-osm-fsq-pit-83063f7/refinement/soft-target-S-deberta-v3-base/manifest.json",
+  "recipe": {
+    "batch_size": 16,
+    "validation_batch_size": 64,
+    "num_epochs": 10,
+    "learning_rate": "2e-4",
+    "weight_decay": "0.01",
+    "warmup_ratio": "0.1",
+    "early_stopping_patience": 3,
+    "max_input_length": 512
+  },
+  "precision": "fp32"
+}

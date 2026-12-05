@@ -1,0 +1,26 @@
+{
+  "student_id": "deberta-v3-base-wdc",
+  "model_name": "microsoft/deberta-v3-base",
+  "tokenizer_use_fast": true,
+  "architecture": "cross_encoder",
+  "num_labels": 2,
+  "label_to_id": {
+    "non-match": 0,
+    "match": 1
+  },
+  "max_input_length": 512,
+  "input_truncation": true,
+  "field_token_caps": {
+    "description": 128
+  },
+  "fine_tuning_method": "lora",
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.05,
+  "lora_target_modules": [
+    "query_proj",
+    "key_proj",
+    "value_proj",
+    "attention.output.dense"
+  ]
+}

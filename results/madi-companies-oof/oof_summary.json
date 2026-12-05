@@ -1,0 +1,40 @@
+{
+  "artifact_type": "wdc_qwen_oof_predictions",
+  "class_mapping": {
+    "match": 1,
+    "non_match": 0
+  },
+  "dataset_id": "madi_companies",
+  "folds": {
+    "fold_01": {
+      "metrics_sha256": "b2db251388d8922dab3a82d2616e67b0e7ff51585d2e4c2d75daf022ad8dcb9d",
+      "prediction_rows": 657,
+      "predictions_sha256": "0b79f9729ad53eea86d1d13cfe985fa6825852874a15f9d475cf13ef56ce3b1d"
+    },
+    "fold_02": {
+      "metrics_sha256": "fc32001f11af0dfa80ba6aeb13f8fc97b45b9c38079b22f5b1922c2ce4037b3e",
+      "prediction_rows": 656,
+      "predictions_sha256": "de14c97dfc469637b1aa8b07efcd9c4f8a6ebe3fb00e62de3683578e505ffa51"
+    },
+    "fold_03": {
+      "metrics_sha256": "0abd7398f62ec2c48899681181e8b572f1cdf7739827a6d5eebde9bda723a0bb",
+      "prediction_rows": 655,
+      "predictions_sha256": "6b2f754c8e9f0343a3822b0f262fbcdc80516f85f7e663d1a2ecc49a797f0863"
+    }
+  },
+  "hidden_gold_accessed": false,
+  "official_test_accessed": false,
+  "official_validation_accessed": false,
+  "output": {
+    "path": "outputs/uncertainty_refinement/madi-companies-oof/oof_predictions.csv",
+    "sha256": "175c23854d7ae323bd725f7648107a3fe489c1b65a2ec7b197a3676a5ef164fe"
+  },
+  "probability_column_order": [
+    "non_match_probability",
+    "match_probability"
+  ],
+  "row_count": 1968,
+  "schema_version": 1,
+  "source_fold_manifest_sha256": "a654d68595b608728965603fbb7d2bae5fc40bf3c38cfabc13b10200aabc157b",
+  "student_id": "qwen3-reranker-0-6b"
+}

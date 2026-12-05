@@ -1,0 +1,267 @@
+{
+  "student_id": "roberta-base-wdc",
+  "model_name": "FacebookAI/roberta-base",
+  "model_revision": null,
+  "architecture": "cross_encoder",
+  "student_config": "configs/students/roberta_base_wdc.json",
+  "train_targets": "data/cache/wdc_products/full_label_targets/gold.jsonl",
+  "validation_targets": "data/cache/wdc_products/serialized/validation.jsonl",
+  "output_dir": "outputs/uncertainty_refinement/students/wdc/roberta-base/arm-G-seed42/run",
+  "train_rows": 2500,
+  "validation_rows": 2500,
+  "batch_size": 16,
+  "gradient_accumulation_steps": 1,
+  "effective_batch_size": 16,
+  "validation_batch_size": 64,
+  "num_epochs": 10,
+  "learning_rate": 0.0002,
+  "weight_decay": 0.01,
+  "warmup_steps_requested": 0,
+  "warmup_ratio": 0.1,
+  "warmup_steps": 157,
+  "max_input_length": 512,
+  "input_truncation": true,
+  "max_target_length": null,
+  "seed": 42,
+  "early_stopping_patience": 3,
+  "checkpoint_metric": "macro_f1",
+  "best_validation_loss": 0.41357234490960837,
+  "best_validation_macro_f1": null,
+  "best_validation_match_f1": null,
+  "decision_threshold": 0.045268092304468155,
+  "classifier_head_epochs": null,
+  "classifier_head_learning_rate": null,
+  "classifier_encoder_learning_rate": null,
+  "classifier_unfreeze_last_n_layers": null,
+  "classifier_unfrozen_encoder_layers": null,
+  "classification_pair_truncation": null,
+  "reranker_instruction": null,
+  "reranker_positive_token": null,
+  "reranker_negative_token": null,
+  "fine_tuning_method": "lora",
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.05,
+  "lora_target_modules": [
+    "query",
+    "key",
+    "value",
+    "attention.output.dense"
+  ],
+  "gradient_checkpointing": false,
+  "checkpoint_manifest": {
+    "schema_version": 1,
+    "model_name": "FacebookAI/roberta-base",
+    "model_revision": null,
+    "fine_tuning_method": "lora",
+    "adapter_checkpoint": "best_adapter",
+    "merged_checkpoint": "best_model",
+    "decision_threshold": "best_model/decision_threshold.json",
+    "standalone_merged_model": true,
+    "directories": [
+      "best_adapter",
+      "best_model"
+    ],
+    "files": [
+      {
+        "path": "best_adapter/README.md",
+        "size_bytes": 5170,
+        "sha256": "9964d11541c5bc7412e0b2726998ccc5211a04d17907ec6ccd19356c7bc63120"
+      },
+      {
+        "path": "best_adapter/adapter_config.json",
+        "size_bytes": 1215,
+        "sha256": "5aee051c036617476bb96078a562cad66935458652e6eef988e2d901f9fedd9b"
+      },
+      {
+        "path": "best_adapter/adapter_model.safetensors",
+        "size_bytes": 4742024,
+        "sha256": "595fda528f1cbbe670aeea612d6322e5321652f000728a45b03cf746e748fc26"
+      },
+      {
+        "path": "best_adapter/decision_threshold.json",
+        "size_bytes": 648,
+        "sha256": "1d84870168ed50ba8afb8a76c5030244528375e404697fe6855b4da3c4b763b0"
+      },
+      {
+        "path": "best_adapter/merges.txt",
+        "size_bytes": 456318,
+        "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+      },
+      {
+        "path": "best_adapter/special_tokens_map.json",
+        "size_bytes": 280,
+        "sha256": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f"
+      },
+      {
+        "path": "best_adapter/tokenizer.json",
+        "size_bytes": 3558741,
+        "sha256": "1f33749d010b4d63908e5c174c341622cb45039dd73a139dcd95bd74cc7e304b"
+      },
+      {
+        "path": "best_adapter/tokenizer_config.json",
+        "size_bytes": 1246,
+        "sha256": "4ea8648e4067230942ac6b32dd61328675bc99ae0a9f4cc665c30a95f0f68712"
+      },
+      {
+        "path": "best_adapter/vocab.json",
+        "size_bytes": 798293,
+        "sha256": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e"
+      },
+      {
+        "path": "best_model/config.json",
+        "size_bytes": 761,
+        "sha256": "8f8d1d7464eef32daf92ea97c612d5822580ff3afbaded16ce6f1eebdb26bd4f"
+      },
+      {
+        "path": "best_model/decision_threshold.json",
+        "size_bytes": 648,
+        "sha256": "1d84870168ed50ba8afb8a76c5030244528375e404697fe6855b4da3c4b763b0"
+      },
+      {
+        "path": "best_model/merges.txt",
+        "size_bytes": 456318,
+        "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+      },
+      {
+        "path": "best_model/model.safetensors",
+        "size_bytes": 498612824,
+        "sha256": "0bb0d9e82915d60812eabf57dfb847a0ac36d019b11a87a2a4bfc5843d137f74"
+      },
+      {
+        "path": "best_model/special_tokens_map.json",
+        "size_bytes": 280,
+        "sha256": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f"
+      },
+      {
+        "path": "best_model/tokenizer.json",
+        "size_bytes": 3558741,
+        "sha256": "1f33749d010b4d63908e5c174c341622cb45039dd73a139dcd95bd74cc7e304b"
+      },
+      {
+        "path": "best_model/tokenizer_config.json",
+        "size_bytes": 1246,
+        "sha256": "4ea8648e4067230942ac6b32dd61328675bc99ae0a9f4cc665c30a95f0f68712"
+      },
+      {
+        "path": "best_model/vocab.json",
+        "size_bytes": 798293,
+        "sha256": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e"
+      }
+    ]
+  },
+  "precision_requested": "fp16",
+  "precision": "fp16",
+  "torch_version": "2.14.1+cu132",
+  "transformers_version": "4.57.6",
+  "cuda_version": "13.2",
+  "cuda_device_name": "NVIDIA L40",
+  "training_wall_seconds": 708.2153060287237,
+  "training_gpu_hours": 0.1967264738968677,
+  "training_time_scope": "trainer.train, including epoch validation and checkpointing; excluding model loading and dataset tokenization",
+  "training_action_wall_seconds": 747.1486190618016,
+  "training_action_time_scope": "train_configured_student through merged-checkpoint finalization; excluding summary serialization",
+  "completed_epochs": 10,
+  "truncation": {
+    "train": {
+      "pairs": 2500,
+      "records": 5000,
+      "capped_values": {
+        "description": 968
+      },
+      "capped_value_share_of_records": {
+        "description": 0.1936
+      },
+      "removed_value_tokens": {
+        "description": 224516
+      },
+      "pairs_over_limit_after_caps": 0,
+      "longest_pair_after_caps": 419
+    },
+    "validation": {
+      "pairs": 2500,
+      "records": 5000,
+      "capped_values": {
+        "description": 925
+      },
+      "capped_value_share_of_records": {
+        "description": 0.185
+      },
+      "removed_value_tokens": {
+        "description": 172362
+      },
+      "pairs_over_limit_after_caps": 2,
+      "longest_pair_after_caps": 517
+    },
+    "field_token_caps": {
+      "description": 128
+    },
+    "max_input_length": 512
+  },
+  "best_epoch": 10,
+  "resumed_after_epochs": [],
+  "optimizer_steps": 1568,
+  "planned_optimizer_steps": 1570,
+  "history": {
+    "train_loss": [
+      0.5316406886099251,
+      0.43497566166956714,
+      0.37371923373478233,
+      0.2936525576908118,
+      0.2587536519310277,
+      0.2290479156728478,
+      0.21645202325170587,
+      0.20647698429644487,
+      0.1670448288386747,
+      0.1658230098720735
+    ],
+    "val_loss": [
+      0.4934826968193054,
+      0.6561750469207763,
+      0.32659140155315397,
+      0.30370078812837603,
+      0.43081386766433716,
+      0.3776308851420879,
+      0.3323562514901161,
+      0.3189141200006008,
+      0.406147016812861,
+      0.41357234490960837
+    ],
+    "val_macro_f1": [
+      0.5704014246884525,
+      0.7240529187659783,
+      0.7794612733996089,
+      0.7969724532224531,
+      0.8100130711007083,
+      0.8131896515476427,
+      0.8206643479984292,
+      0.8268100086001202,
+      0.8279743362822969,
+      0.8283196694932307
+    ],
+    "val_same_f1": [
+      0.3348095659875997,
+      0.572944297082228,
+      0.6608996539792387,
+      0.6875,
+      0.7014925373134328,
+      0.7052132701421802,
+      0.7144259077526987,
+      0.7238658777120316,
+      0.7243460764587525,
+      0.7295004712535342
+    ],
+    "val_decision_threshold": [
+      0.18572558462619781,
+      0.023599296808242798,
+      0.3634774386882782,
+      0.3493107259273529,
+      0.05399884283542633,
+      0.10239443182945251,
+      0.3871978223323822,
+      0.31642207503318787,
+      0.13805456459522247,
+      0.045268092304468155
+    ]
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "madi_companies": {
+    "qwen3-reranker-0-6b": {
+      "pairs": 1968,
+      "wrong_total": 140,
+      "random_precision": 7.1,
+      "ours": {
+        "size": 88,
+        "wrong": 42,
+        "precision": 47.7,
+        "recall": 30.0
+      },
+      "cl": {
+        "size": 48,
+        "wrong": 24,
+        "precision": 50.0,
+        "recall": 17.1
+      },
+      "cl_top_k": {
+        "size": 88,
+        "wrong": 35,
+        "precision": 39.8,
+        "recall": 25.0
+      },
+      "two_of_three_only": {
+        "size": 16,
+        "wrong": 7,
+        "precision": 43.8,
+        "recall": 5.0
+      },
+      "disagreement_only": {
+        "size": 79,
+        "wrong": 38,
+        "precision": 48.1,
+        "recall": 27.1
+      }
+    },
+    "roberta-base": {
+      "pairs": 1968,
+      "wrong_total": 140,
+      "random_precision": 7.1,
+      "ours": {
+        "size": 82,
+        "wrong": 31,
+        "precision": 37.8,
+        "recall": 22.1
+      },
+      "cl": {
+        "size": 50,
+        "wrong": 19,
+        "precision": 38.0,
+        "recall": 13.6
+      },
+      "cl_top_k": {
+        "size": 82,
+        "wrong": 27,
+        "precision": 32.9,
+        "recall": 19.3
+      },
+      "two_of_three_only": {
+        "size": 16,
+        "wrong": 7,
+        "precision": 43.8,
+        "recall": 5.0
+      },
+      "disagreement_only": {
+        "size": 70,
+        "wrong": 25,
+        "precision": 35.7,
+        "recall": 17.9
+      }
+    },
+    "deberta-v3-base": {
+      "pairs": 1968,
+      "wrong_total": 140,
+      "random_precision": 7.1,
+      "ours": {
+        "size": 80,
+        "wrong": 36,
+        "precision": 45.0,
+        "recall": 25.7
+      },
+      "cl": {
+        "size": 28,
+        "wrong": 11,
+        "precision": 39.3,
+        "recall": 7.9
+      },
+      "cl_top_k": {
+        "size": 80,
+        "wrong": 25,
+        "precision": 31.2,
+        "recall": 17.9
+      },
+      "two_of_three_only": {
+        "size": 16,
+        "wrong": 7,
+        "precision": 43.8,
+        "recall": 5.0
+      },
+      "disagreement_only": {
+        "size": 66,
+        "wrong": 30,
+        "precision": 45.5,
+        "recall": 21.4
+      }
+    }
+  },
+  "geo_er_pit": {
+    "qwen3-reranker-0-6b": {
+      "pairs": 2500,
+      "wrong_total": 128,
+      "random_precision": 5.1,
+      "ours": {
+        "size": 131,
+        "wrong": 49,
+        "precision": 37.4,
+        "recall": 38.3
+      },
+      "cl": {
+        "size": 54,
+        "wrong": 21,
+        "precision": 38.9,
+        "recall": 16.4
+      },
+      "cl_top_k": {
+        "size": 131,
+        "wrong": 43,
+        "precision": 32.8,
+        "recall": 33.6
+      },
+      "two_of_three_only": {
+        "size": 30,
+        "wrong": 15,
+        "precision": 50.0,
+        "recall": 11.7
+      },
+      "disagreement_only": {
+        "size": 112,
+        "wrong": 40,
+        "precision": 35.7,
+        "recall": 31.2
+      }
+    },
+    "roberta-base": {
+      "pairs": 2500,
+      "wrong_total": 128,
+      "random_precision": 5.1,
+      "ours": {
+        "size": 151,
+        "wrong": 61,
+        "precision": 40.4,
+        "recall": 47.7
+      },
+      "cl": {
+        "size": 53,
+        "wrong": 28,
+        "precision": 52.8,
+        "recall": 21.9
+      },
+      "cl_top_k": {
+        "size": 151,
+        "wrong": 61,
+        "precision": 40.4,
+        "recall": 47.7
+      },
+      "two_of_three_only": {
+        "size": 30,
+        "wrong": 15,
+        "precision": 50.0,
+        "recall": 11.7
+      },
+      "disagreement_only": {
+        "size": 133,
+        "wrong": 54,
+        "precision": 40.6,
+        "recall": 42.2
+      }
+    },
+    "deberta-v3-base": {
+      "pairs": 2500,
+      "wrong_total": 128,
+      "random_precision": 5.1,
+      "ours": {
+        "size": 170,
+        "wrong": 49,
+        "precision": 28.8,
+        "recall": 38.3
+      },
+      "cl": {
+        "size": 90,
+        "wrong": 24,
+        "precision": 26.7,
+        "recall": 18.8
+      },
+      "cl_top_k": {
+        "size": 170,
+        "wrong": 38,
+        "precision": 22.4,
+        "recall": 29.7
+      },
+      "two_of_three_only": {
+        "size": 30,
+        "wrong": 15,
+        "precision": 50.0,
+        "recall": 11.7
+      },
+      "disagreement_only": {
+        "size": 152,
+        "wrong": 40,
+        "precision": 26.3,
+        "recall": 31.2
+      }
+    }
+  },
+  "wdc": {
+    "qwen3-reranker-0-6b": {
+      "pairs": 2500,
+      "wrong_total": 79,
+      "random_precision": 3.2,
+      "ours": {
+        "size": 158,
+        "wrong": 28,
+        "precision": 17.7,
+        "recall": 35.4
+      },
+      "cl": {
+        "size": 120,
+        "wrong": 20,
+        "precision": 16.7,
+        "recall": 25.3
+      },
+      "cl_top_k": {
+        "size": 158,
+        "wrong": 24,
+        "precision": 15.2,
+        "recall": 30.4
+      },
+      "two_of_three_only": {
+        "size": 13,
+        "wrong": 6,
+        "precision": 46.2,
+        "recall": 7.6
+      },
+      "disagreement_only": {
+        "size": 149,
+        "wrong": 24,
+        "precision": 16.1,
+        "recall": 30.4
+      }
+    },
+    "roberta-base": {
+      "pairs": 2500,
+      "wrong_total": 79,
+      "random_precision": 3.2,
+      "ours": {
+        "size": 339,
+        "wrong": 40,
+        "precision": 11.8,
+        "recall": 50.6
+      },
+      "cl": {
+        "size": 240,
+        "wrong": 31,
+        "precision": 12.9,
+        "recall": 39.2
+      },
+      "cl_top_k": {
+        "size": 339,
+        "wrong": 38,
+        "precision": 11.2,
+        "recall": 48.1
+      },
+      "two_of_three_only": {
+        "size": 13,
+        "wrong": 6,
+        "precision": 46.2,
+        "recall": 7.6
+      },
+      "disagreement_only": {
+        "size": 335,
+        "wrong": 38,
+        "precision": 11.3,
+        "recall": 48.1
+      }
+    },
+    "deberta-v3-base": {
+      "pairs": 2500,
+      "wrong_total": 79,
+      "random_precision": 3.2,
+      "ours": {
+        "size": 183,
+        "wrong": 33,
+        "precision": 18.0,
+        "recall": 41.8
+      },
+      "cl": {
+        "size": 141,
+        "wrong": 23,
+        "precision": 16.3,
+        "recall": 29.1
+      },
+      "cl_top_k": {
+        "size": 183,
+        "wrong": 27,
+        "precision": 14.8,
+        "recall": 34.2
+      },
+      "two_of_three_only": {
+        "size": 13,
+        "wrong": 6,
+        "precision": 46.2,
+        "recall": 7.6
+      },
+      "disagreement_only": {
+        "size": 176,
+        "wrong": 29,
+        "precision": 16.5,
+        "recall": 36.7
+      }
+    }
+  }
+}

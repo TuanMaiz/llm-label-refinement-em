@@ -1,0 +1,57 @@
+{
+  "fields": {
+    "expected_gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "precision": "fp16",
+    "seed": "44",
+    "stage": "madi_companies_arm_S",
+    "train_rows": "1968",
+    "validation_rows": "948"
+  },
+  "files": {
+    "audit": {
+      "path": "outputs/uncertainty_refinement/madi-companies-qwen/arm-S-seed44/preflight/input-length-audit.json",
+      "sha256": "929b0cb8118808faae57bc61c956a6b2d39ab86ee1cda92263bbf8551507d19f"
+    },
+    "backend": {
+      "path": "models/generative_reranker_student.py",
+      "sha256": "2c66c4aa3aa81225ef1fe308877889a7f2923497f4ad32eb4511e3091b5ce009"
+    },
+    "config_loader": {
+      "path": "models/student_config.py",
+      "sha256": "7825014b04f93026b7c0d488ed68c71acaca8266c0efbb06c8cfa8959f05237b"
+    },
+    "evaluator": {
+      "path": "experiments/evaluate_student.py",
+      "sha256": "0d02282941a91b087b23c51f99b23447feb4cd8bc3e138479bbe2a1c5a42e55f"
+    },
+    "manifest": {
+      "path": "data/cache/madi_companies/madi-bench-companies-base-062058d/refinement/soft-target-S/manifest.json",
+      "sha256": "2512ab9d4ac1bcc3a64ae4e302bea36c197dcf855cc5ead86e6ce014af6a2738"
+    },
+    "runner": {
+      "path": "scripts/run_madi_companies_arms.sh",
+      "sha256": "6bcebae7e3fcbf28e3aa4c4a0227d2a2461493c926cb2bc4ab8ff06eaad886d7"
+    },
+    "runtime": {
+      "path": "outputs/uncertainty_refinement/madi-companies-qwen/arm-S-seed44/preflight/runtime.json",
+      "sha256": "2553f53f4c1cd55ed478c27a233f02dec3222c654767019566a942969ee4a3f8"
+    },
+    "student_config": {
+      "path": "configs/students/qwen3_reranker_0_6b_madi_companies.json",
+      "sha256": "6c3b55de751f2aec7f52ac01a72a4c817df050f5c8a4730c0f5242010ffeeb1f"
+    },
+    "train": {
+      "path": "data/cache/madi_companies/madi-bench-companies-base-062058d/refinement/soft-target-S/train.jsonl",
+      "sha256": "ddc0583e3cda48bc062bf38a86fcbc017cd83632d0c353a5bd1abe3fe26af6f2"
+    },
+    "trainer": {
+      "path": "experiments/train_student.py",
+      "sha256": "83d7c1badd626ba9eaf85876b606c0c23f47ef5d35efb9ffbbd2c89e84c8e865"
+    },
+    "validation": {
+      "path": "data/cache/madi_companies/madi-bench-companies-base-062058d/serialized/validation.jsonl",
+      "sha256": "b455c6fb45f1d12cffb1ef719f5f086f9b6f3ffe32b5df407ca8064d72452627"
+    }
+  },
+  "schema_version": 1
+}

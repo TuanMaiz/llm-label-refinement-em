@@ -1,0 +1,20 @@
+{
+  "arm": "A",
+  "seed": 44,
+  "student": "roberta-base",
+  "dataset": "wdc",
+  "student_config": "configs/students/roberta_base_wdc.json",
+  "train": "data/cache/wdc_products/refinement/category-rule-A/train.jsonl",
+  "manifest": "data/cache/wdc_products/refinement/category-rule-A/manifest.json",
+  "recipe": {
+    "batch_size": 16,
+    "validation_batch_size": 64,
+    "num_epochs": 10,
+    "learning_rate": "2e-4",
+    "weight_decay": "0.01",
+    "warmup_ratio": "0.1",
+    "early_stopping_patience": 3,
+    "max_input_length": 512
+  },
+  "precision": "fp16"
+}

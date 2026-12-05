@@ -1,0 +1,36 @@
+{
+  "fields": {
+    "arm": "G",
+    "precision": "fp16",
+    "rows": "4500",
+    "seed": "43",
+    "split": "test"
+  },
+  "files": {
+    "evaluator": {
+      "path": "experiments/evaluate_student.py",
+      "sha256": "0d02282941a91b087b23c51f99b23447feb4cd8bc3e138479bbe2a1c5a42e55f"
+    },
+    "runner": {
+      "path": "scripts/run_wdc_qwen_treatment_arms.sh",
+      "sha256": "84d0767fcb1a7ccf793dc8acef10bb303886b41d93c7963fd302fce1682111cd"
+    },
+    "student_config": {
+      "path": "configs/students/qwen3_reranker_0_6b.json",
+      "sha256": "bc0a20186bafef993f6516d34bfde245c9798429ef5bcfc2a34ce0b0612bc02e"
+    },
+    "summary": {
+      "path": "/content/drive/MyDrive/thesis-colab/wdc-t4/arm-G-seed43/run/training_summary.json",
+      "sha256": "4818f164dac7d877b87a8cefeed44aea96128690b7b030ac8222f2fd5792e80b"
+    },
+    "test": {
+      "path": "data/cache/wdc_products/serialized/test.jsonl",
+      "sha256": "1e74a7f5757d05caefb4dcaf48372a657b862f03584ec42adbbcadb2abca3055"
+    },
+    "threshold": {
+      "path": "/content/drive/MyDrive/thesis-colab/wdc-t4/arm-G-seed43/run/best_model/decision_threshold.json",
+      "sha256": "8127deb85c88d05d87ee07336233fb2b244b9d202755f6dea76e628c4696d0cc"
+    }
+  },
+  "schema_version": 1
+}

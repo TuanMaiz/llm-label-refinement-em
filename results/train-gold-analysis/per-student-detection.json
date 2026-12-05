@@ -1,0 +1,170 @@
+{
+  "wdc": {
+    "qwen3-reranker-0-6b": {
+      "pairs": 2500,
+      "flagged": 158,
+      "selection_counts": {
+        "two_of_three": 13,
+        "disagreement": 149,
+        "overlap": 4,
+        "union": 158
+      },
+      "teacher_wrong_total": 79,
+      "flag_wrong": 28,
+      "flag_err_rate": 17.7,
+      "rest_err_rate": 2.2,
+      "enrichment_vs_all": 5.6,
+      "share_of_wrong_caught": 35.4,
+      "flagged_teacher_correct": 130,
+      "flagged_student_correct_at_0_5": 35
+    },
+    "roberta-base": {
+      "pairs": 2500,
+      "flagged": 339,
+      "selection_counts": {
+        "two_of_three": 13,
+        "disagreement": 335,
+        "overlap": 9,
+        "union": 339
+      },
+      "teacher_wrong_total": 79,
+      "flag_wrong": 40,
+      "flag_err_rate": 11.8,
+      "rest_err_rate": 1.8,
+      "enrichment_vs_all": 3.7,
+      "share_of_wrong_caught": 50.6,
+      "flagged_teacher_correct": 299,
+      "flagged_student_correct_at_0_5": 56
+    },
+    "deberta-v3-base": {
+      "pairs": 2500,
+      "flagged": 183,
+      "selection_counts": {
+        "two_of_three": 13,
+        "disagreement": 176,
+        "overlap": 6,
+        "union": 183
+      },
+      "teacher_wrong_total": 79,
+      "flag_wrong": 33,
+      "flag_err_rate": 18.0,
+      "rest_err_rate": 2.0,
+      "enrichment_vs_all": 5.7,
+      "share_of_wrong_caught": 41.8,
+      "flagged_teacher_correct": 150,
+      "flagged_student_correct_at_0_5": 60
+    }
+  },
+  "madi_companies": {
+    "qwen3-reranker-0-6b": {
+      "pairs": 1968,
+      "flagged": 88,
+      "selection_counts": {
+        "two_of_three": 16,
+        "disagreement": 79,
+        "overlap": 7,
+        "union": 88
+      },
+      "teacher_wrong_total": 140,
+      "flag_wrong": 42,
+      "flag_err_rate": 47.7,
+      "rest_err_rate": 5.2,
+      "enrichment_vs_all": 6.7,
+      "share_of_wrong_caught": 30.0,
+      "flagged_teacher_correct": 46,
+      "flagged_student_correct_at_0_5": 43
+    },
+    "roberta-base": {
+      "pairs": 1968,
+      "flagged": 82,
+      "selection_counts": {
+        "two_of_three": 16,
+        "disagreement": 70,
+        "overlap": 4,
+        "union": 82
+      },
+      "teacher_wrong_total": 140,
+      "flag_wrong": 31,
+      "flag_err_rate": 37.8,
+      "rest_err_rate": 5.8,
+      "enrichment_vs_all": 5.3,
+      "share_of_wrong_caught": 22.1,
+      "flagged_teacher_correct": 51,
+      "flagged_student_correct_at_0_5": 35
+    },
+    "deberta-v3-base": {
+      "pairs": 1968,
+      "flagged": 80,
+      "selection_counts": {
+        "two_of_three": 16,
+        "disagreement": 66,
+        "overlap": 2,
+        "union": 80
+      },
+      "teacher_wrong_total": 140,
+      "flag_wrong": 36,
+      "flag_err_rate": 45.0,
+      "rest_err_rate": 5.5,
+      "enrichment_vs_all": 6.3,
+      "share_of_wrong_caught": 25.7,
+      "flagged_teacher_correct": 44,
+      "flagged_student_correct_at_0_5": 35
+    }
+  },
+  "geo_er_pit": {
+    "qwen3-reranker-0-6b": {
+      "pairs": 2500,
+      "flagged": 131,
+      "selection_counts": {
+        "two_of_three": 30,
+        "disagreement": 112,
+        "overlap": 11,
+        "union": 131
+      },
+      "teacher_wrong_total": 128,
+      "flag_wrong": 49,
+      "flag_err_rate": 37.4,
+      "rest_err_rate": 3.3,
+      "enrichment_vs_all": 7.3,
+      "share_of_wrong_caught": 38.3,
+      "flagged_teacher_correct": 82,
+      "flagged_student_correct_at_0_5": 66
+    },
+    "roberta-base": {
+      "pairs": 2500,
+      "flagged": 151,
+      "selection_counts": {
+        "two_of_three": 30,
+        "disagreement": 133,
+        "overlap": 12,
+        "union": 151
+      },
+      "teacher_wrong_total": 128,
+      "flag_wrong": 61,
+      "flag_err_rate": 40.4,
+      "rest_err_rate": 2.9,
+      "enrichment_vs_all": 7.9,
+      "share_of_wrong_caught": 47.7,
+      "flagged_teacher_correct": 90,
+      "flagged_student_correct_at_0_5": 76
+    },
+    "deberta-v3-base": {
+      "pairs": 2500,
+      "flagged": 170,
+      "selection_counts": {
+        "two_of_three": 30,
+        "disagreement": 152,
+        "overlap": 12,
+        "union": 170
+      },
+      "teacher_wrong_total": 128,
+      "flag_wrong": 49,
+      "flag_err_rate": 28.8,
+      "rest_err_rate": 3.4,
+      "enrichment_vs_all": 5.6,
+      "share_of_wrong_caught": 38.3,
+      "flagged_teacher_correct": 121,
+      "flagged_student_correct_at_0_5": 62
+    }
+  }
+}

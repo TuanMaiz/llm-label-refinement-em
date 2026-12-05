@@ -1,0 +1,152 @@
+{
+  "WDC": {
+    "pairs": 2500,
+    "flagged": 158,
+    "teacher_wrong_total": 79,
+    "teacher_wrong_FP_FN_total": [
+      37,
+      42
+    ],
+    "flag_wrong": 28,
+    "flag_err_rate": 17.7,
+    "rest_wrong": 51,
+    "rest_err_rate": 2.2,
+    "share_of_wrong_caught": 35.4,
+    "flag_wrong_FP_FN": [
+      7,
+      21
+    ],
+    "only_2of3": [
+      4,
+      9
+    ],
+    "only_disagree": [
+      22,
+      145
+    ],
+    "both": [
+      2,
+      4
+    ],
+    "wrong_pairs: |hard-gold| -> |soft-gold|": [
+      1,
+      0.604
+    ],
+    "right_pairs: |hard-gold| -> |soft-gold|": [
+      0,
+      0.439
+    ],
+    "all_flagged: |hard-gold| -> |soft-gold|": [
+      0.177,
+      0.468
+    ],
+    "B_removed_right_wrong": [
+      130,
+      28
+    ],
+    "flagged: teacher correct / student@0.5 correct": [
+      130,
+      35
+    ]
+  },
+  "Companies": {
+    "pairs": 1968,
+    "flagged": 88,
+    "teacher_wrong_total": 140,
+    "teacher_wrong_FP_FN_total": [
+      13,
+      127
+    ],
+    "flag_wrong": 42,
+    "flag_err_rate": 47.7,
+    "rest_wrong": 98,
+    "rest_err_rate": 5.2,
+    "share_of_wrong_caught": 30.0,
+    "flag_wrong_FP_FN": [
+      3,
+      39
+    ],
+    "only_2of3": [
+      4,
+      9
+    ],
+    "only_disagree": [
+      35,
+      72
+    ],
+    "both": [
+      3,
+      7
+    ],
+    "wrong_pairs: |hard-gold| -> |soft-gold|": [
+      1,
+      0.628
+    ],
+    "right_pairs: |hard-gold| -> |soft-gold|": [
+      0,
+      0.386
+    ],
+    "all_flagged: |hard-gold| -> |soft-gold|": [
+      0.477,
+      0.502
+    ],
+    "B_removed_right_wrong": [
+      46,
+      42
+    ],
+    "flagged: teacher correct / student@0.5 correct": [
+      46,
+      43
+    ]
+  },
+  "Geo-ER": {
+    "pairs": 2500,
+    "flagged": 131,
+    "teacher_wrong_total": 128,
+    "teacher_wrong_FP_FN_total": [
+      81,
+      47
+    ],
+    "flag_wrong": 49,
+    "flag_err_rate": 37.4,
+    "rest_wrong": 79,
+    "rest_err_rate": 3.3,
+    "share_of_wrong_caught": 38.3,
+    "flag_wrong_FP_FN": [
+      36,
+      13
+    ],
+    "only_2of3": [
+      9,
+      19
+    ],
+    "only_disagree": [
+      34,
+      101
+    ],
+    "both": [
+      6,
+      11
+    ],
+    "wrong_pairs: |hard-gold| -> |soft-gold|": [
+      1,
+      0.668
+    ],
+    "right_pairs: |hard-gold| -> |soft-gold|": [
+      0,
+      0.317
+    ],
+    "all_flagged: |hard-gold| -> |soft-gold|": [
+      0.374,
+      0.448
+    ],
+    "B_removed_right_wrong": [
+      82,
+      49
+    ],
+    "flagged: teacher correct / student@0.5 correct": [
+      82,
+      66
+    ]
+  }
+}

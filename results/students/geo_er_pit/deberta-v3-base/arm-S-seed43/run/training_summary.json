@@ -1,0 +1,259 @@
+{
+  "student_id": "deberta-v3-base",
+  "model_name": "microsoft/deberta-v3-base",
+  "model_revision": null,
+  "architecture": "cross_encoder",
+  "student_config": "configs/students/deberta_v3_base.json",
+  "train_targets": "data/cache/geo_er/geo-er-osm-fsq-pit-83063f7/refinement/soft-target-S-deberta-v3-base/train.jsonl",
+  "validation_targets": "data/cache/geo_er/geo-er-osm-fsq-pit-83063f7/serialized/validation.jsonl",
+  "output_dir": "outputs/uncertainty_refinement/students/geo_er_pit/deberta-v3-base/arm-S-seed43/run",
+  "train_rows": 2500,
+  "validation_rows": 999,
+  "batch_size": 16,
+  "gradient_accumulation_steps": 1,
+  "effective_batch_size": 16,
+  "validation_batch_size": 64,
+  "num_epochs": 10,
+  "learning_rate": 0.0002,
+  "weight_decay": 0.01,
+  "warmup_steps_requested": 0,
+  "warmup_ratio": 0.1,
+  "warmup_steps": 157,
+  "max_input_length": 512,
+  "input_truncation": true,
+  "max_target_length": null,
+  "seed": 43,
+  "early_stopping_patience": 3,
+  "checkpoint_metric": "macro_f1",
+  "best_validation_loss": 0.16485322879122064,
+  "best_validation_macro_f1": null,
+  "best_validation_match_f1": null,
+  "decision_threshold": 0.29461246728897095,
+  "classifier_head_epochs": null,
+  "classifier_head_learning_rate": null,
+  "classifier_encoder_learning_rate": null,
+  "classifier_unfreeze_last_n_layers": null,
+  "classifier_unfrozen_encoder_layers": null,
+  "classification_pair_truncation": null,
+  "reranker_instruction": null,
+  "reranker_positive_token": null,
+  "reranker_negative_token": null,
+  "fine_tuning_method": "lora",
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.05,
+  "lora_target_modules": [
+    "query_proj",
+    "key_proj",
+    "value_proj",
+    "attention.output.dense"
+  ],
+  "gradient_checkpointing": false,
+  "checkpoint_manifest": {
+    "schema_version": 1,
+    "model_name": "microsoft/deberta-v3-base",
+    "model_revision": null,
+    "fine_tuning_method": "lora",
+    "adapter_checkpoint": "best_adapter",
+    "merged_checkpoint": "best_model",
+    "decision_threshold": "best_model/decision_threshold.json",
+    "standalone_merged_model": true,
+    "modules_to_save": [
+      "classifier",
+      "pooler",
+      "score",
+      "pre_classifier"
+    ],
+    "directories": [
+      "best_adapter",
+      "best_model"
+    ],
+    "files": [
+      {
+        "path": "best_adapter/README.md",
+        "size_bytes": 5174,
+        "sha256": "5fb1c520bd3767c3c6f7653c0aa0c2560bf1593fb79e51e958c9e67f7b73b646"
+      },
+      {
+        "path": "best_adapter/adapter_config.json",
+        "size_bytes": 1246,
+        "sha256": "d189ff731e7ef1ccbf27f7f175ced23b5bb4a1bb0d409fbd0b75c06f8995c474"
+      },
+      {
+        "path": "best_adapter/adapter_model.safetensors",
+        "size_bytes": 4742256,
+        "sha256": "275fe4a598187773cbab8c65915ce3d153f16e855276f3537f92cec01798c53d"
+      },
+      {
+        "path": "best_adapter/added_tokens.json",
+        "size_bytes": 23,
+        "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+      },
+      {
+        "path": "best_adapter/decision_threshold.json",
+        "size_bytes": 691,
+        "sha256": "daa694e2fddb7d8e0e67998508b1bf76e5bd22d66257763fd51f4e34b9d99e45"
+      },
+      {
+        "path": "best_adapter/special_tokens_map.json",
+        "size_bytes": 286,
+        "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+      },
+      {
+        "path": "best_adapter/spm.model",
+        "size_bytes": 2464616,
+        "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+      },
+      {
+        "path": "best_adapter/tokenizer.json",
+        "size_bytes": 8656722,
+        "sha256": "b10b7a38aab2e62572ac50a805095f1fb9d7096d9a9384f5ca2d9b4457c84b33"
+      },
+      {
+        "path": "best_adapter/tokenizer_config.json",
+        "size_bytes": 1315,
+        "sha256": "e6c4c771911c211618a2d46488dc7e9e499f051773cd4ff4faeca6fe55fdf569"
+      },
+      {
+        "path": "best_model/added_tokens.json",
+        "size_bytes": 23,
+        "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+      },
+      {
+        "path": "best_model/config.json",
+        "size_bytes": 960,
+        "sha256": "b99631ce91b17eae8f44d2e565928d13a12e224c05530c0c1ba3a448937cb9b4"
+      },
+      {
+        "path": "best_model/decision_threshold.json",
+        "size_bytes": 691,
+        "sha256": "daa694e2fddb7d8e0e67998508b1bf76e5bd22d66257763fd51f4e34b9d99e45"
+      },
+      {
+        "path": "best_model/model.safetensors",
+        "size_bytes": 737719272,
+        "sha256": "71e26b7eba05be99773d4154a5c4e29998c54e916b276480b1e701a4d167af37"
+      },
+      {
+        "path": "best_model/special_tokens_map.json",
+        "size_bytes": 286,
+        "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+      },
+      {
+        "path": "best_model/spm.model",
+        "size_bytes": 2464616,
+        "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+      },
+      {
+        "path": "best_model/tokenizer.json",
+        "size_bytes": 8656722,
+        "sha256": "b10b7a38aab2e62572ac50a805095f1fb9d7096d9a9384f5ca2d9b4457c84b33"
+      },
+      {
+        "path": "best_model/tokenizer_config.json",
+        "size_bytes": 1315,
+        "sha256": "e6c4c771911c211618a2d46488dc7e9e499f051773cd4ff4faeca6fe55fdf569"
+      }
+    ]
+  },
+  "precision_requested": "fp32",
+  "precision": "fp32",
+  "torch_version": "2.14.1+cu132",
+  "transformers_version": "4.57.6",
+  "cuda_version": "13.2",
+  "cuda_device_name": "NVIDIA L40",
+  "training_wall_seconds": 235.76025316910818,
+  "training_gpu_hours": 0.06548895921364116,
+  "training_time_scope": "trainer.train, including epoch validation and checkpointing; excluding model loading and dataset tokenization",
+  "training_action_wall_seconds": 244.3307189969346,
+  "training_action_time_scope": "train_configured_student through merged-checkpoint finalization; excluding summary serialization",
+  "completed_epochs": 10,
+  "truncation": {
+    "train": {
+      "pairs": 2500,
+      "records": 5000,
+      "capped_values": {},
+      "capped_value_share_of_records": {},
+      "removed_value_tokens": {},
+      "pairs_over_limit_after_caps": 0,
+      "longest_pair_after_caps": 138
+    },
+    "validation": {
+      "pairs": 999,
+      "records": 1998,
+      "capped_values": {},
+      "capped_value_share_of_records": {},
+      "removed_value_tokens": {},
+      "pairs_over_limit_after_caps": 0,
+      "longest_pair_after_caps": 128
+    },
+    "field_token_caps": {},
+    "max_input_length": 512
+  },
+  "best_epoch": 9,
+  "resumed_after_epochs": [],
+  "optimizer_steps": 1570,
+  "planned_optimizer_steps": 1570,
+  "history": {
+    "train_loss": [
+      0.5974580133986321,
+      0.18927017561972712,
+      0.15127467478411924,
+      0.10910404201857983,
+      0.08776512607312198,
+      0.07735730483731297,
+      0.07198819458472785,
+      0.06683040746846562,
+      0.06869762375095123,
+      0.06258114032776564
+    ],
+    "val_loss": [
+      0.29677898010930737,
+      0.2197345762221782,
+      0.20557301666762856,
+      0.19410632957925308,
+      0.16941446244895636,
+      0.1698915626372661,
+      0.17351306945055694,
+      0.17596875243000798,
+      0.16485322879122064,
+      0.16850123412019616
+    ],
+    "val_macro_f1": [
+      0.9006905845116142,
+      0.9296647617365612,
+      0.9309735800568524,
+      0.9407806630736566,
+      0.9431977788665686,
+      0.9455054579396202,
+      0.9455054579396202,
+      0.9451712795319527,
+      0.9464564547038639,
+      0.9444756652607007
+    ],
+    "val_same_f1": [
+      0.8581436077057794,
+      0.9015025041736228,
+      0.9022298456260722,
+      0.9162393162393162,
+      0.9196581196581196,
+      0.9228130360205831,
+      0.9228130360205831,
+      0.9220103986135182,
+      0.9251247920133112,
+      0.920353982300885
+    ],
+    "val_decision_threshold": [
+      0.7319829165935516,
+      0.8348273932933807,
+      0.7210657596588135,
+      0.8605897128582001,
+      0.8489314913749695,
+      0.7813773453235626,
+      0.8586792051792145,
+      0.8502854704856873,
+      0.29461246728897095,
+      0.9040000736713409
+    ]
+  }
+}

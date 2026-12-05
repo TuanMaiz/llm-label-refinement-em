@@ -1,0 +1,16 @@
+{
+  "commit": "2bcbf98ad905e421c5640e1fed7824654405342c",
+  "arm": "S",
+  "seed": "44",
+  "gpu": "Tesla T4",
+  "precision": "fp16",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "train_rows": 2500,
+  "validation_rows": 2500,
+  "packages": {
+    "transformers": "4.57.6",
+    "peft": "0.21.2",
+    "accelerate": "1.15.0"
+  }
+}

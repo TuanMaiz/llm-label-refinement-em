@@ -1,0 +1,101 @@
+{
+  "adapter_checkpoint": "best_adapter",
+  "decision_threshold": "best_model/decision_threshold.json",
+  "directories": [
+    "best_adapter",
+    "best_model"
+  ],
+  "files": [
+    {
+      "path": "best_adapter/README.md",
+      "sha256": "9964d11541c5bc7412e0b2726998ccc5211a04d17907ec6ccd19356c7bc63120",
+      "size_bytes": 5170
+    },
+    {
+      "path": "best_adapter/adapter_config.json",
+      "sha256": "d920392e30a3e1dbeba2b722885a01bcd60a0a1fb3f8a1162bf019567f65e6c3",
+      "size_bytes": 1215
+    },
+    {
+      "path": "best_adapter/adapter_model.safetensors",
+      "sha256": "3be965097b0c2ec561d325bbc78295fa5b4d8f99ac0cd1eacdd332be4133c9c8",
+      "size_bytes": 4742024
+    },
+    {
+      "path": "best_adapter/decision_threshold.json",
+      "sha256": "38d43f9d484840992e1de81426b75db2c4b615d220926ba07acec2b7aa321d17",
+      "size_bytes": 692
+    },
+    {
+      "path": "best_adapter/merges.txt",
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+      "size_bytes": 456318
+    },
+    {
+      "path": "best_adapter/special_tokens_map.json",
+      "sha256": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f",
+      "size_bytes": 280
+    },
+    {
+      "path": "best_adapter/tokenizer.json",
+      "sha256": "1f33749d010b4d63908e5c174c341622cb45039dd73a139dcd95bd74cc7e304b",
+      "size_bytes": 3558741
+    },
+    {
+      "path": "best_adapter/tokenizer_config.json",
+      "sha256": "4ea8648e4067230942ac6b32dd61328675bc99ae0a9f4cc665c30a95f0f68712",
+      "size_bytes": 1246
+    },
+    {
+      "path": "best_adapter/vocab.json",
+      "sha256": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e",
+      "size_bytes": 798293
+    },
+    {
+      "path": "best_model/config.json",
+      "sha256": "8f8d1d7464eef32daf92ea97c612d5822580ff3afbaded16ce6f1eebdb26bd4f",
+      "size_bytes": 761
+    },
+    {
+      "path": "best_model/decision_threshold.json",
+      "sha256": "38d43f9d484840992e1de81426b75db2c4b615d220926ba07acec2b7aa321d17",
+      "size_bytes": 692
+    },
+    {
+      "path": "best_model/merges.txt",
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+      "size_bytes": 456318
+    },
+    {
+      "path": "best_model/model.safetensors",
+      "sha256": "a6a2518dd014178dba27ad69031ad07bb4c5f8bd69bc6907129ea157035c1dc5",
+      "size_bytes": 498612824
+    },
+    {
+      "path": "best_model/special_tokens_map.json",
+      "sha256": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f",
+      "size_bytes": 280
+    },
+    {
+      "path": "best_model/tokenizer.json",
+      "sha256": "1f33749d010b4d63908e5c174c341622cb45039dd73a139dcd95bd74cc7e304b",
+      "size_bytes": 3558741
+    },
+    {
+      "path": "best_model/tokenizer_config.json",
+      "sha256": "4ea8648e4067230942ac6b32dd61328675bc99ae0a9f4cc665c30a95f0f68712",
+      "size_bytes": 1246
+    },
+    {
+      "path": "best_model/vocab.json",
+      "sha256": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e",
+      "size_bytes": 798293
+    }
+  ],
+  "fine_tuning_method": "lora",
+  "merged_checkpoint": "best_model",
+  "model_name": "FacebookAI/roberta-base",
+  "model_revision": null,
+  "schema_version": 1,
+  "standalone_merged_model": true
+}

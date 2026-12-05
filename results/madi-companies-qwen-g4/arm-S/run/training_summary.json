@@ -1,0 +1,254 @@
+{
+  "student_id": "qwen3-reranker-0-6b",
+  "model_name": "Qwen/Qwen3-Reranker-0.6B",
+  "model_revision": null,
+  "architecture": "generative_reranker",
+  "student_config": "configs/students/qwen3_reranker_0_6b_madi_companies.json",
+  "train_targets": "data/cache/madi_companies/madi-bench-companies-base-062058d/refinement/soft-target-S/train.jsonl",
+  "validation_targets": "data/cache/madi_companies/madi-bench-companies-base-062058d/serialized/validation.jsonl",
+  "output_dir": "outputs/uncertainty_refinement/madi-companies-qwen/arm-S/run",
+  "train_rows": 1968,
+  "validation_rows": 948,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 16,
+  "effective_batch_size": 16,
+  "validation_batch_size": 1,
+  "num_epochs": 10,
+  "learning_rate": 0.0002,
+  "weight_decay": 0.01,
+  "warmup_steps_requested": 0,
+  "warmup_ratio": 0.1,
+  "warmup_steps": 123,
+  "max_input_length": 4096,
+  "input_truncation": false,
+  "max_target_length": null,
+  "seed": 42,
+  "early_stopping_patience": 3,
+  "checkpoint_metric": "macro_f1",
+  "best_validation_loss": 0.40535354011264935,
+  "best_validation_macro_f1": 0.9533831628638867,
+  "best_validation_match_f1": 0.9390243902439024,
+  "decision_threshold": 0.026556573808193207,
+  "classifier_head_epochs": null,
+  "classifier_head_learning_rate": null,
+  "classifier_encoder_learning_rate": null,
+  "classifier_unfreeze_last_n_layers": null,
+  "classifier_unfrozen_encoder_layers": null,
+  "classification_pair_truncation": null,
+  "reranker_instruction": "Determine whether Record A and Record B describe the same real-world company. Answer yes only when they refer to the same company.",
+  "reranker_positive_token": "yes",
+  "reranker_negative_token": "no",
+  "fine_tuning_method": "lora",
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.05,
+  "lora_target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "gradient_checkpointing": true,
+  "checkpoint_manifest": {
+    "schema_version": 1,
+    "model_name": "Qwen/Qwen3-Reranker-0.6B",
+    "model_revision": null,
+    "fine_tuning_method": "lora",
+    "adapter_checkpoint": "best_adapter",
+    "merged_checkpoint": "best_model",
+    "decision_threshold": "best_model/decision_threshold.json",
+    "standalone_merged_model": true,
+    "directories": [
+      "best_adapter",
+      "best_model"
+    ],
+    "files": [
+      {
+        "path": "best_adapter/README.md",
+        "size_bytes": 5202,
+        "sha256": "0c8d27b81d95dca9ba8cd686cfeee75d16d50a283a517c9e3d4fd4f44fd0bf90"
+      },
+      {
+        "path": "best_adapter/adapter_config.json",
+        "size_bytes": 1130,
+        "sha256": "21ad3558ad70b01cfd3e75ebcf7aa9516c2f19fcadff3120dce20e8b26450b16"
+      },
+      {
+        "path": "best_adapter/adapter_model.safetensors",
+        "size_bytes": 9204512,
+        "sha256": "8e97d9108db81b905157ef160ee8a56849f55ff81ae5eef23fec2b628c997574"
+      },
+      {
+        "path": "best_adapter/added_tokens.json",
+        "size_bytes": 707,
+        "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+      },
+      {
+        "path": "best_adapter/chat_template.jinja",
+        "size_bytes": 741,
+        "sha256": "6f682162495ec5b39fd9005c01b6aa2a74669379fe967039f1e2cbbe8752369d"
+      },
+      {
+        "path": "best_adapter/decision_threshold.json",
+        "size_bytes": 692,
+        "sha256": "c290d19d2210b872df9d3d428ce8d4f4af230b61f818a9a06ebc86ab85f0c328"
+      },
+      {
+        "path": "best_adapter/merges.txt",
+        "size_bytes": 1671853,
+        "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+      },
+      {
+        "path": "best_adapter/special_tokens_map.json",
+        "size_bytes": 613,
+        "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+      },
+      {
+        "path": "best_adapter/tokenizer.json",
+        "size_bytes": 11422654,
+        "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+      },
+      {
+        "path": "best_adapter/tokenizer_config.json",
+        "size_bytes": 5430,
+        "sha256": "ffe7b045351d007df591529681cad1b162859afaa83abc082da65c7e8eb994da"
+      },
+      {
+        "path": "best_adapter/vocab.json",
+        "size_bytes": 2776833,
+        "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      {
+        "path": "best_model/added_tokens.json",
+        "size_bytes": 707,
+        "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+      },
+      {
+        "path": "best_model/chat_template.jinja",
+        "size_bytes": 741,
+        "sha256": "6f682162495ec5b39fd9005c01b6aa2a74669379fe967039f1e2cbbe8752369d"
+      },
+      {
+        "path": "best_model/config.json",
+        "size_bytes": 1385,
+        "sha256": "7c9c7f844bf47a957a2d5b59915f06cca424c9dc5d1a8f3cb8cbc295aa736ae9"
+      },
+      {
+        "path": "best_model/decision_threshold.json",
+        "size_bytes": 692,
+        "sha256": "c290d19d2210b872df9d3d428ce8d4f4af230b61f818a9a06ebc86ab85f0c328"
+      },
+      {
+        "path": "best_model/generation_config.json",
+        "size_bytes": 214,
+        "sha256": "64d86df2173901c58389974bde21f7d2ab9eb7d79f35a337753329d39cf265c0"
+      },
+      {
+        "path": "best_model/merges.txt",
+        "size_bytes": 1671853,
+        "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+      },
+      {
+        "path": "best_model/model.safetensors",
+        "size_bytes": 2383141336,
+        "sha256": "bfd08c7228e4dcd21aeabd54c6fff4fdb77ca4609f6175893e39f50963fcbf42"
+      },
+      {
+        "path": "best_model/special_tokens_map.json",
+        "size_bytes": 613,
+        "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+      },
+      {
+        "path": "best_model/tokenizer.json",
+        "size_bytes": 11422654,
+        "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+      },
+      {
+        "path": "best_model/tokenizer_config.json",
+        "size_bytes": 5430,
+        "sha256": "ffe7b045351d007df591529681cad1b162859afaa83abc082da65c7e8eb994da"
+      },
+      {
+        "path": "best_model/vocab.json",
+        "size_bytes": 2776833,
+        "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    ]
+  },
+  "precision_requested": "fp16",
+  "precision": "fp16",
+  "torch_version": "2.14.1+cu130",
+  "transformers_version": "4.57.6",
+  "cuda_version": "13.0",
+  "cuda_device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "training_wall_seconds": 6027.547308853999,
+  "training_gpu_hours": 1.6743186969038888,
+  "training_time_scope": "trainer.train, including epoch validation and checkpointing; excluding model loading and dataset tokenization",
+  "training_action_wall_seconds": 6036.176133775,
+  "training_action_time_scope": "train_configured_student through merged-checkpoint finalization; excluding summary serialization",
+  "completed_epochs": 10,
+  "optimizer_steps": 1230,
+  "planned_optimizer_steps": 1230,
+  "history": {
+    "train_loss": [
+      0.1320045383663515,
+      0.061508288660372425,
+      0.05391024094632884,
+      0.03932634092258,
+      0.032897748963340606,
+      0.029201184856612945,
+      0.027423591121018352,
+      0.026732184191329354,
+      0.026397888294410542,
+      0.026255321427349886
+    ],
+    "val_loss": [
+      0.19538831351321723,
+      0.2578776596506082,
+      0.28798262720869494,
+      0.286765597312695,
+      0.415528433760273,
+      0.41583317490435373,
+      0.40535354011264935,
+      0.4248055027869003,
+      0.43192451270132676,
+      0.43760273015992746
+    ],
+    "val_macro_f1": [
+      0.9487947518057853,
+      0.9502036977089352,
+      0.9393981117230527,
+      0.951052321007081,
+      0.9474422770578024,
+      0.951052321007081,
+      0.9533831628638867,
+      0.9521833537346759,
+      0.9521833537346759,
+      0.9522519633966116
+    ],
+    "val_same_f1": [
+      0.9331306990881459,
+      0.9353383458646616,
+      0.9207317073170731,
+      0.9359756097560976,
+      0.9310872894333844,
+      0.9359756097560976,
+      0.9390243902439024,
+      0.9374045801526717,
+      0.9374045801526717,
+      0.9375951293759512
+    ],
+    "val_decision_threshold": [
+      0.09401018917560577,
+      0.02498779445886612,
+      0.03993731737136841,
+      0.08945459872484207,
+      0.014172364957630634,
+      0.01784873753786087,
+      0.026556573808193207,
+      0.02779562398791313,
+      0.021125193685293198,
+      0.01196109876036644
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "fields": {
+    "expected_gpu": "NVIDIA L4",
+    "precision": "fp16",
+    "seed": "42",
+    "stage": "geo_er_pit_arm_B",
+    "train_rows": "2369",
+    "validation_rows": "999"
+  },
+  "files": {
+    "audit": {
+      "path": "outputs/uncertainty_refinement/geo-er-qwen/arm-B/preflight/input-length-audit.json",
+      "sha256": "7b000aa43de5bbd45508f2b814fb0ce4456caed345d20687303b48f1ff85dbdd"
+    },
+    "backend": {
+      "path": "models/generative_reranker_student.py",
+      "sha256": "2c66c4aa3aa81225ef1fe308877889a7f2923497f4ad32eb4511e3091b5ce009"
+    },
+    "config_loader": {
+      "path": "models/student_config.py",
+      "sha256": "7825014b04f93026b7c0d488ed68c71acaca8266c0efbb06c8cfa8959f05237b"
+    },
+    "evaluator": {
+      "path": "experiments/evaluate_student.py",
+      "sha256": "0d02282941a91b087b23c51f99b23447feb4cd8bc3e138479bbe2a1c5a42e55f"
+    },
+    "manifest": {
+      "path": "data/cache/geo_er/geo-er-osm-fsq-pit-83063f7/refinement/category-rule-B/manifest.json",
+      "sha256": "9e1824f0c9818de4457929061407bdcf5ba78f716e941f1a675f3e088994378b"
+    },
+    "runner": {
+      "path": "scripts/run_geo_er_arms.sh",
+      "sha256": "1e132863e118c4890b7e3cfacfcb5b74aa23a67f2489f71e1d55d657e821fa1d"
+    },
+    "runtime": {
+      "path": "outputs/uncertainty_refinement/geo-er-qwen/arm-B/preflight/runtime.json",
+      "sha256": "b5ced52e72d2bb354e44d89fdba44fba2945ac4520826ccf87f35151dd86c827"
+    },
+    "student_config": {
+      "path": "configs/students/qwen3_reranker_0_6b_geo_er_pit.json",
+      "sha256": "e2c2b0a1e4b6910b4a296f5f91d6d3639be31734f39142086553d978f3b5e357"
+    },
+    "train": {
+      "path": "data/cache/geo_er/geo-er-osm-fsq-pit-83063f7/refinement/category-rule-B/train.jsonl",
+      "sha256": "14ce818d0f520d27dc688b56c417c58327b5d564c0eef6dd0aa22029c3cc3437"
+    },
+    "trainer": {
+      "path": "experiments/train_student.py",
+      "sha256": "83d7c1badd626ba9eaf85876b606c0c23f47ef5d35efb9ffbbd2c89e84c8e865"
+    },
+    "validation": {
+      "path": "data/cache/geo_er/geo-er-osm-fsq-pit-83063f7/serialized/validation.jsonl",
+      "sha256": "f5487ed05333d7a18ae0a573bec796f019cc62f0d5b5efdd29fa8f511163c4da"
+    }
+  },
+  "schema_version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "fields": {
+    "arm": "G",
+    "precision": "fp16",
+    "rows": "599",
+    "seed": "43",
+    "split": "test"
+  },
+  "files": {
+    "evaluator": {
+      "path": "experiments/evaluate_student.py",
+      "sha256": "0d02282941a91b087b23c51f99b23447feb4cd8bc3e138479bbe2a1c5a42e55f"
+    },
+    "runner": {
+      "path": "scripts/run_madi_companies_arms.sh",
+      "sha256": "6bcebae7e3fcbf28e3aa4c4a0227d2a2461493c926cb2bc4ab8ff06eaad886d7"
+    },
+    "student_config": {
+      "path": "configs/students/qwen3_reranker_0_6b_madi_companies.json",
+      "sha256": "6c3b55de751f2aec7f52ac01a72a4c817df050f5c8a4730c0f5242010ffeeb1f"
+    },
+    "summary": {
+      "path": "outputs/uncertainty_refinement/madi-companies-qwen/arm-G-seed43/run/training_summary.json",
+      "sha256": "a496273c4bf15b836359b4bd5a3b5b9e60441b611d41e9da81850858f2ce64a6"
+    },
+    "test": {
+      "path": "data/cache/madi_companies/madi-bench-companies-base-062058d/serialized-test/test.jsonl",
+      "sha256": "6d5842c3644bdc9248bbd81d105c486c5941d2c54d5e3d4de2aa7c6b18f87365"
+    },
+    "threshold": {
+      "path": "outputs/uncertainty_refinement/madi-companies-qwen/arm-G-seed43/run/best_model/decision_threshold.json",
+      "sha256": "3a11d93efd001d6d782c08505aeddc6f2b0d882ffa3bbee81b3d382a591a3fb6"
+    }
+  },
+  "schema_version": 1
+}

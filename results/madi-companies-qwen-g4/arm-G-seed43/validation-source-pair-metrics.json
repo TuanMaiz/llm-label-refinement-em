@@ -1,0 +1,21 @@
+{
+  "split": "validation",
+  "source_pairs": {
+    "forbes_2_dbpedia": {
+      "pairs": 219,
+      "tp": 96,
+      "fp": 6,
+      "fn": 8,
+      "match_f1": 0.9320388349514563
+    },
+    "forbes_2_fullcontact": {
+      "pairs": 729,
+      "tp": 218,
+      "fp": 9,
+      "fn": 13,
+      "match_f1": 0.9519650655021834
+    }
+  },
+  "pooled_match_f1": 0.9457831325301206,
+  "mean_source_pair_match_f1": 0.9420019502268199
+}

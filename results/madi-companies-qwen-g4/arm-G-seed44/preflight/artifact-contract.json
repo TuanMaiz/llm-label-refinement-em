@@ -1,0 +1,57 @@
+{
+  "fields": {
+    "expected_gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "precision": "fp16",
+    "seed": "44",
+    "stage": "madi_companies_arm_G",
+    "train_rows": "1968",
+    "validation_rows": "948"
+  },
+  "files": {
+    "audit": {
+      "path": "outputs/uncertainty_refinement/madi-companies-qwen/arm-G-seed44/preflight/input-length-audit.json",
+      "sha256": "e708dd511eece4372f27e87886eb24fdd0049290e94cf9a53385201682fc13af"
+    },
+    "backend": {
+      "path": "models/generative_reranker_student.py",
+      "sha256": "2c66c4aa3aa81225ef1fe308877889a7f2923497f4ad32eb4511e3091b5ce009"
+    },
+    "config_loader": {
+      "path": "models/student_config.py",
+      "sha256": "7825014b04f93026b7c0d488ed68c71acaca8266c0efbb06c8cfa8959f05237b"
+    },
+    "evaluator": {
+      "path": "experiments/evaluate_student.py",
+      "sha256": "0d02282941a91b087b23c51f99b23447feb4cd8bc3e138479bbe2a1c5a42e55f"
+    },
+    "manifest": {
+      "path": "data/cache/madi_companies/madi-bench-companies-base-062058d/arm-manifests/G.json",
+      "sha256": "b81a86bd659e1c7bb2d7dcb8a3b007767a5b9d2081b58bd03ba8e5668df2b12b"
+    },
+    "runner": {
+      "path": "scripts/run_madi_companies_arms.sh",
+      "sha256": "6bcebae7e3fcbf28e3aa4c4a0227d2a2461493c926cb2bc4ab8ff06eaad886d7"
+    },
+    "runtime": {
+      "path": "outputs/uncertainty_refinement/madi-companies-qwen/arm-G-seed44/preflight/runtime.json",
+      "sha256": "c43c5b30020d7753ac9aa1b201d25e9ab02efadc6262b01d1e6e72352924ff74"
+    },
+    "student_config": {
+      "path": "configs/students/qwen3_reranker_0_6b_madi_companies.json",
+      "sha256": "6c3b55de751f2aec7f52ac01a72a4c817df050f5c8a4730c0f5242010ffeeb1f"
+    },
+    "train": {
+      "path": "data/cache/madi_companies/madi-bench-companies-base-062058d/full_label_targets/gold.jsonl",
+      "sha256": "0e6dc4cf59789a60950ee03950715e6c45982bef2f18faede067fadf7302fc62"
+    },
+    "trainer": {
+      "path": "experiments/train_student.py",
+      "sha256": "83d7c1badd626ba9eaf85876b606c0c23f47ef5d35efb9ffbbd2c89e84c8e865"
+    },
+    "validation": {
+      "path": "data/cache/madi_companies/madi-bench-companies-base-062058d/serialized/validation.jsonl",
+      "sha256": "b455c6fb45f1d12cffb1ef719f5f086f9b6f3ffe32b5df407ca8064d72452627"
+    }
+  },
+  "schema_version": 1
+}

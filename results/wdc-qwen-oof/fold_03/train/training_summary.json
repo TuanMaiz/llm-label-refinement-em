@@ -1,0 +1,249 @@
+{
+  "student_id": "qwen3-reranker-0-6b",
+  "model_name": "Qwen/Qwen3-Reranker-0.6B",
+  "model_revision": null,
+  "architecture": "generative_reranker",
+  "student_config": "configs/students/qwen3_reranker_0_6b.json",
+  "train_targets": "data/cache/wdc_products/oof/majority-3fold/fold_03/train.jsonl",
+  "validation_targets": "data/cache/wdc_products/oof/majority-3fold/fold_03/val.jsonl",
+  "output_dir": "/root/low-label-distilling-thesis/outputs/uncertainty_refinement/wdc-qwen-oof/fold_03/train",
+  "train_rows": 1334,
+  "validation_rows": 333,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 16,
+  "effective_batch_size": 16,
+  "validation_batch_size": 1,
+  "num_epochs": 10,
+  "learning_rate": 0.0002,
+  "weight_decay": 0.01,
+  "warmup_steps_requested": 0,
+  "warmup_ratio": 0.1,
+  "warmup_steps": 84,
+  "max_input_length": 4096,
+  "input_truncation": false,
+  "max_target_length": null,
+  "seed": 42,
+  "early_stopping_patience": 3,
+  "checkpoint_metric": "macro_f1",
+  "best_validation_loss": 0.3106968884362438,
+  "best_validation_macro_f1": 0.9396107972379159,
+  "best_validation_match_f1": 0.9037037037037037,
+  "decision_threshold": 0.030214589089155197,
+  "classifier_head_epochs": null,
+  "classifier_head_learning_rate": null,
+  "classifier_encoder_learning_rate": null,
+  "classifier_unfreeze_last_n_layers": null,
+  "classifier_unfrozen_encoder_layers": null,
+  "classification_pair_truncation": null,
+  "reranker_instruction": "Determine whether Record A and Record B describe the same real-world product. Answer yes only when they refer to the same product.",
+  "reranker_positive_token": "yes",
+  "reranker_negative_token": "no",
+  "fine_tuning_method": "lora",
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.05,
+  "lora_target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "gradient_checkpointing": true,
+  "checkpoint_manifest": {
+    "schema_version": 1,
+    "model_name": "Qwen/Qwen3-Reranker-0.6B",
+    "model_revision": null,
+    "fine_tuning_method": "lora",
+    "adapter_checkpoint": "best_adapter",
+    "merged_checkpoint": "best_model",
+    "decision_threshold": "best_model/decision_threshold.json",
+    "standalone_merged_model": true,
+    "directories": [
+      "best_adapter",
+      "best_model"
+    ],
+    "files": [
+      {
+        "path": "best_adapter/README.md",
+        "size_bytes": 5202,
+        "sha256": "b802a19fddfed2bf3aead213a093a5ea0270a6800876bb55cba554129011405b"
+      },
+      {
+        "path": "best_adapter/adapter_config.json",
+        "size_bytes": 1130,
+        "sha256": "703622304e7ea5a285fccdb00f7d226edf60ee7d332b147adec5994d84fc5e57"
+      },
+      {
+        "path": "best_adapter/adapter_model.safetensors",
+        "size_bytes": 9204512,
+        "sha256": "8aeec79a336c9b3231865718551176b20f51cd6e64d545dff8bac658276c97f6"
+      },
+      {
+        "path": "best_adapter/added_tokens.json",
+        "size_bytes": 707,
+        "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+      },
+      {
+        "path": "best_adapter/chat_template.jinja",
+        "size_bytes": 741,
+        "sha256": "6f682162495ec5b39fd9005c01b6aa2a74669379fe967039f1e2cbbe8752369d"
+      },
+      {
+        "path": "best_adapter/decision_threshold.json",
+        "size_bytes": 687,
+        "sha256": "dda5b54aec816693c1ad2d26b16cbf6ef28f7efbed3486d20620f8a870c8132b"
+      },
+      {
+        "path": "best_adapter/merges.txt",
+        "size_bytes": 1671853,
+        "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+      },
+      {
+        "path": "best_adapter/special_tokens_map.json",
+        "size_bytes": 613,
+        "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+      },
+      {
+        "path": "best_adapter/tokenizer.json",
+        "size_bytes": 11422654,
+        "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+      },
+      {
+        "path": "best_adapter/tokenizer_config.json",
+        "size_bytes": 5430,
+        "sha256": "ffe7b045351d007df591529681cad1b162859afaa83abc082da65c7e8eb994da"
+      },
+      {
+        "path": "best_adapter/vocab.json",
+        "size_bytes": 2776833,
+        "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      {
+        "path": "best_model/added_tokens.json",
+        "size_bytes": 707,
+        "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+      },
+      {
+        "path": "best_model/chat_template.jinja",
+        "size_bytes": 741,
+        "sha256": "6f682162495ec5b39fd9005c01b6aa2a74669379fe967039f1e2cbbe8752369d"
+      },
+      {
+        "path": "best_model/config.json",
+        "size_bytes": 1385,
+        "sha256": "7c9c7f844bf47a957a2d5b59915f06cca424c9dc5d1a8f3cb8cbc295aa736ae9"
+      },
+      {
+        "path": "best_model/decision_threshold.json",
+        "size_bytes": 687,
+        "sha256": "dda5b54aec816693c1ad2d26b16cbf6ef28f7efbed3486d20620f8a870c8132b"
+      },
+      {
+        "path": "best_model/generation_config.json",
+        "size_bytes": 214,
+        "sha256": "64d86df2173901c58389974bde21f7d2ab9eb7d79f35a337753329d39cf265c0"
+      },
+      {
+        "path": "best_model/merges.txt",
+        "size_bytes": 1671853,
+        "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+      },
+      {
+        "path": "best_model/model.safetensors",
+        "size_bytes": 2383141336,
+        "sha256": "dd59541db97fd2e1c43fa89090c5bed33df34ed03d88cb1e16704447bdb68b6d"
+      },
+      {
+        "path": "best_model/special_tokens_map.json",
+        "size_bytes": 613,
+        "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+      },
+      {
+        "path": "best_model/tokenizer.json",
+        "size_bytes": 11422654,
+        "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+      },
+      {
+        "path": "best_model/tokenizer_config.json",
+        "size_bytes": 5430,
+        "sha256": "ffe7b045351d007df591529681cad1b162859afaa83abc082da65c7e8eb994da"
+      },
+      {
+        "path": "best_model/vocab.json",
+        "size_bytes": 2776833,
+        "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    ]
+  },
+  "precision_requested": "auto",
+  "precision": "fp16",
+  "torch_version": "2.2.1",
+  "transformers_version": "4.57.6",
+  "cuda_version": "12.1",
+  "cuda_device_name": "Tesla V100-SXM2-32GB",
+  "training_wall_seconds": 2913.919999524951,
+  "training_gpu_hours": 0.8094222220902642,
+  "training_time_scope": "trainer.train, including epoch validation and checkpointing; excluding model loading and dataset tokenization",
+  "training_action_wall_seconds": 2927.631569603458,
+  "training_action_time_scope": "train_configured_student through merged-checkpoint finalization; excluding summary serialization",
+  "completed_epochs": 9,
+  "optimizer_steps": 753,
+  "planned_optimizer_steps": 840,
+  "history": {
+    "train_loss": [
+      0.30558350908230236,
+      0.13716988821508358,
+      0.05937859628282359,
+      0.010979823839490846,
+      0.00870148842752878,
+      5.4399411454614004e-05,
+      1.464440882232018e-05,
+      1.0624321555252913e-05,
+      8.952357256889008e-06
+    ],
+    "val_loss": [
+      0.1528013476165536,
+      0.1892835001631029,
+      0.25445535349091347,
+      0.3348126207925514,
+      0.2928932006779892,
+      0.3106968884362438,
+      0.3291389273200355,
+      0.33713808884413327,
+      0.34176848105593566
+    ],
+    "val_macro_f1": [
+      0.8996504339440694,
+      0.9287294000142685,
+      0.9149642492339122,
+      0.9338610827374872,
+      0.9389326975976526,
+      0.9396107972379159,
+      0.9389326975976526,
+      0.9389326975976526,
+      0.9389326975976526
+    ],
+    "val_same_f1": [
+      0.8360655737704916,
+      0.8854961832061069,
+      0.8636363636363636,
+      0.8939393939393939,
+      0.9022556390977443,
+      0.9037037037037037,
+      0.9022556390977443,
+      0.9022556390977443,
+      0.9022556390977443
+    ],
+    "val_decision_threshold": [
+      0.600164920091629,
+      0.19930800795555115,
+      0.04885777831077576,
+      0.10743747651576996,
+      0.8950654864311218,
+      0.030214589089155197,
+      0.07211220264434814,
+      0.06853749603033066,
+      0.057918086647987366
+    ]
+  }
+}

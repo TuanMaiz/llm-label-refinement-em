@@ -1,0 +1,24 @@
+{
+  "val_loss": 0.4139768047004938,
+  "decision_threshold": 0.02534717507660389,
+  "selection_metric": "validation_macro_f1",
+  "validation_metrics": {
+    "same_precision": 0.6355421686746988,
+    "same_recall": 0.844,
+    "same_f1": 0.7250859106529209,
+    "different_precision": 0.9575163398692811,
+    "different_recall": 0.879,
+    "different_f1": 0.9165797705943691,
+    "macro_precision": 0.79652925427199,
+    "macro_recall": 0.8614999999999999,
+    "macro_f1": 0.820832840623645,
+    "accuracy": 0.872,
+    "tp": 422,
+    "fp": 242,
+    "tn": 1758,
+    "fn": 78
+  },
+  "validation_rows": 2500,
+  "checkpoint_metric": "macro_f1",
+  "epoch": 9
+}

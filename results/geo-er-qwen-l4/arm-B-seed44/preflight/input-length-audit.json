@@ -1,0 +1,31 @@
+{
+  "student_id": "qwen3-reranker-0-6b",
+  "model_name": "Qwen/Qwen3-Reranker-0.6B",
+  "max_input_length": 4096,
+  "maximum_token_count": 272,
+  "total_rows": 3368,
+  "input_truncation": false,
+  "padding": "dynamic_left",
+  "files": [
+    {
+      "path": "data/cache/geo_er/geo-er-osm-fsq-pit-83063f7/refinement/category-rule-B/train.jsonl",
+      "rows": 2369,
+      "max_input_length": 4096,
+      "maximum_token_count": 272,
+      "overflow_count": 0,
+      "overflow_examples": [],
+      "input_truncation": false,
+      "padding": "dynamic_left"
+    },
+    {
+      "path": "data/cache/geo_er/geo-er-osm-fsq-pit-83063f7/serialized/validation.jsonl",
+      "rows": 999,
+      "max_input_length": 4096,
+      "maximum_token_count": 261,
+      "overflow_count": 0,
+      "overflow_examples": [],
+      "input_truncation": false,
+      "padding": "dynamic_left"
+    }
+  ]
+}

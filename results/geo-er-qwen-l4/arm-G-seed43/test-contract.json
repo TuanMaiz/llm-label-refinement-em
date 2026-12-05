@@ -1,0 +1,36 @@
+{
+  "fields": {
+    "arm": "G",
+    "precision": "fp16",
+    "rows": "1502",
+    "seed": "43",
+    "split": "test"
+  },
+  "files": {
+    "evaluator": {
+      "path": "experiments/evaluate_student.py",
+      "sha256": "0d02282941a91b087b23c51f99b23447feb4cd8bc3e138479bbe2a1c5a42e55f"
+    },
+    "runner": {
+      "path": "scripts/run_geo_er_arms.sh",
+      "sha256": "1e132863e118c4890b7e3cfacfcb5b74aa23a67f2489f71e1d55d657e821fa1d"
+    },
+    "student_config": {
+      "path": "configs/students/qwen3_reranker_0_6b_geo_er_pit.json",
+      "sha256": "e2c2b0a1e4b6910b4a296f5f91d6d3639be31734f39142086553d978f3b5e357"
+    },
+    "summary": {
+      "path": "outputs/uncertainty_refinement/geo-er-qwen/arm-G-seed43/run/training_summary.json",
+      "sha256": "2a4d78005694adab849ecfd8d37290a5372c6f48d8f1038617ea8c40f579daf8"
+    },
+    "test": {
+      "path": "data/cache/geo_er/geo-er-osm-fsq-pit-83063f7/serialized-test/test.jsonl",
+      "sha256": "58d8283daf1f572f5f43a0b85df42cef0605b0d2de875bf694bb594f5d6d6d47"
+    },
+    "threshold": {
+      "path": "outputs/uncertainty_refinement/geo-er-qwen/arm-G-seed43/run/best_model/decision_threshold.json",
+      "sha256": "d0653c5be3b2304cc766bc7fd3e86d311658e124a767b05162cdf55439c548db"
+    }
+  },
+  "schema_version": 1
+}

@@ -1,0 +1,40 @@
+{
+  "artifact_type": "wdc_qwen_oof_predictions",
+  "class_mapping": {
+    "match": 1,
+    "non_match": 0
+  },
+  "dataset_id": "madi_companies",
+  "folds": {
+    "fold_01": {
+      "metrics_sha256": "b419c15d9457e360dd05f340335bda143fa3894579bfea5004dd70e7c81867d4",
+      "prediction_rows": 657,
+      "predictions_sha256": "eddffaeba2cd0ed04dacb47517d05aae6202d7ad8640b5b8dca30ac6745ec7a6"
+    },
+    "fold_02": {
+      "metrics_sha256": "5bb7d54c4c1548d021e468633baff6630b1c7083633f7e2ea76f4279cdd6c179",
+      "prediction_rows": 656,
+      "predictions_sha256": "5457838b1ad2e35ca9d315b836188424f24d7eb90147fc358283bd44f1a6558d"
+    },
+    "fold_03": {
+      "metrics_sha256": "a7ff171268f3e42eee592a94cce69576f419e1e324aba6b2e5c1ce56a3c79b8f",
+      "prediction_rows": 655,
+      "predictions_sha256": "71b87fbd8e357c95c4535b1973822ace6479491578e77aedcdeb93ed35a1223e"
+    }
+  },
+  "hidden_gold_accessed": false,
+  "official_test_accessed": false,
+  "official_validation_accessed": false,
+  "output": {
+    "path": "outputs/uncertainty_refinement/students/madi_companies/deberta-v3-base/oof/oof_predictions.csv",
+    "sha256": "692c55a74877b681997df34366b17785472d2f570e35b2729796a6bff0f65543"
+  },
+  "probability_column_order": [
+    "non_match_probability",
+    "match_probability"
+  ],
+  "row_count": 1968,
+  "schema_version": 1,
+  "source_fold_manifest_sha256": "a654d68595b608728965603fbb7d2bae5fc40bf3c38cfabc13b10200aabc157b",
+  "student_id": "deberta-v3-base"
+}

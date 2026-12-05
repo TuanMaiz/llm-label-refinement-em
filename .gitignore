@@ -1,0 +1,9 @@
+# benchmark data and run outputs are never committed
+data/raw/
+data/cache/
+outputs/
+*.zip
+.env
+__pycache__/
+*.py[cod]
+.venv/

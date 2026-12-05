@@ -1,0 +1,68 @@
+{
+  "fields": {
+    "batch_size": "1",
+    "dataset_id": "wdc_products_80cc_small_100un",
+    "fold": "fold_02",
+    "git_commit": "89dbcddf2aad7f5da3663f25ce18a26e8bc286c8",
+    "gradient_accumulation_steps": "16",
+    "inner_validation_percent": "20",
+    "learning_rate": "2e-4",
+    "num_epochs": "10",
+    "stage": "wdc_qwen_oof",
+    "student_id": "qwen3-reranker-0-6b",
+    "test_scope": "locked",
+    "warmup_ratio": "0.10",
+    "weight_decay": "0.01"
+  },
+  "files": {
+    "evaluator": {
+      "path": "experiments/evaluate_student.py",
+      "sha256": "0d02282941a91b087b23c51f99b23447feb4cd8bc3e138479bbe2a1c5a42e55f"
+    },
+    "fold_manifest": {
+      "path": "data/cache/wdc_products/oof/majority-3fold/fold_02/manifest.json",
+      "sha256": "1eeebe65b18296f25e4e2410b503a4856d40c1ca8293fa7c83cf3e62996b2247"
+    },
+    "held_out": {
+      "path": "data/cache/wdc_products/oof/majority-3fold/fold_02/test-heldout.jsonl",
+      "sha256": "e21a69ea25ee0c2828380dace27acb8c0e54d5c892383e33981515a285107c76"
+    },
+    "oof_manifest": {
+      "path": "data/cache/wdc_products/oof/majority-3fold/oof_manifest.json",
+      "sha256": "6f743f0155fed2fddd989d20cfb41ea34e114ef6a9f47499096a7dda105e1158"
+    },
+    "runner": {
+      "path": "scripts/run_wdc_qwen_oof.sh",
+      "sha256": "f42eb085a0dd0ea939d3a6e94b0a8e18379ba847ed5929bc66ef99f1c25b5d2c"
+    },
+    "runtime_identity": {
+      "path": "/root/low-label-distilling-thesis/outputs/uncertainty_refinement/wdc-qwen-oof/runtime-identity.json",
+      "sha256": "c7d0404a298ad6989d211b45bc0d068eb66381fb989ff0b82a0afcf2ab54ca4c"
+    },
+    "student_config": {
+      "path": "configs/students/qwen3_reranker_0_6b.json",
+      "sha256": "bc0a20186bafef993f6516d34bfde245c9798429ef5bcfc2a34ce0b0612bc02e"
+    },
+    "train": {
+      "path": "data/cache/wdc_products/oof/majority-3fold/fold_02/train.jsonl",
+      "sha256": "60065e14e57c1c02dbc263ee62bb73ee73cb8347a94e9cff6cdb286caf0160a6"
+    },
+    "trainer": {
+      "path": "experiments/train_student.py",
+      "sha256": "83d7c1badd626ba9eaf85876b606c0c23f47ef5d35efb9ffbbd2c89e84c8e865"
+    },
+    "trainer_core": {
+      "path": "experiments/trainer.py",
+      "sha256": "5415a44e953319dacd1d450ac2da1ac748275992334951f379f8009b76fec1e4"
+    },
+    "validation": {
+      "path": "data/cache/wdc_products/oof/majority-3fold/fold_02/val.jsonl",
+      "sha256": "0f879b09e85077dbd7907ec34955839c8bbbcf51b5144c27394ab980e4380705"
+    },
+    "workflow": {
+      "path": "experiments/wdc_qwen_oof.py",
+      "sha256": "60310b377c0a34a22666ab89e3d4a8bbcd6c2ff8abb4531b262ad05d40ac666c"
+    }
+  },
+  "schema_version": 1
+}

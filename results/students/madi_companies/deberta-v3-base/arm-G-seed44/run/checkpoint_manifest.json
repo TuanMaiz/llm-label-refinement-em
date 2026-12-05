@@ -1,0 +1,107 @@
+{
+  "adapter_checkpoint": "best_adapter",
+  "decision_threshold": "best_model/decision_threshold.json",
+  "directories": [
+    "best_adapter",
+    "best_model"
+  ],
+  "files": [
+    {
+      "path": "best_adapter/README.md",
+      "sha256": "5fb1c520bd3767c3c6f7653c0aa0c2560bf1593fb79e51e958c9e67f7b73b646",
+      "size_bytes": 5174
+    },
+    {
+      "path": "best_adapter/adapter_config.json",
+      "sha256": "72f9dc49aeabe957f0d54ab1bdae97f0fa63dc2db454a8f8c5c6867c6bc6b354",
+      "size_bytes": 1246
+    },
+    {
+      "path": "best_adapter/adapter_model.safetensors",
+      "sha256": "0663fac17df21626adc0013230ee583b21d73df062c2fc590587fac19f14a804",
+      "size_bytes": 4742256
+    },
+    {
+      "path": "best_adapter/added_tokens.json",
+      "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f",
+      "size_bytes": 23
+    },
+    {
+      "path": "best_adapter/decision_threshold.json",
+      "sha256": "20d7d7404d20c6adaeb60104ddf0dcc67f6dbf87ba4e453ff263d3327ec89e80",
+      "size_bytes": 692
+    },
+    {
+      "path": "best_adapter/special_tokens_map.json",
+      "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9",
+      "size_bytes": 286
+    },
+    {
+      "path": "best_adapter/spm.model",
+      "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd",
+      "size_bytes": 2464616
+    },
+    {
+      "path": "best_adapter/tokenizer.json",
+      "sha256": "b10b7a38aab2e62572ac50a805095f1fb9d7096d9a9384f5ca2d9b4457c84b33",
+      "size_bytes": 8656722
+    },
+    {
+      "path": "best_adapter/tokenizer_config.json",
+      "sha256": "e6c4c771911c211618a2d46488dc7e9e499f051773cd4ff4faeca6fe55fdf569",
+      "size_bytes": 1315
+    },
+    {
+      "path": "best_model/added_tokens.json",
+      "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f",
+      "size_bytes": 23
+    },
+    {
+      "path": "best_model/config.json",
+      "sha256": "b99631ce91b17eae8f44d2e565928d13a12e224c05530c0c1ba3a448937cb9b4",
+      "size_bytes": 960
+    },
+    {
+      "path": "best_model/decision_threshold.json",
+      "sha256": "20d7d7404d20c6adaeb60104ddf0dcc67f6dbf87ba4e453ff263d3327ec89e80",
+      "size_bytes": 692
+    },
+    {
+      "path": "best_model/model.safetensors",
+      "sha256": "9b83ac185e7a63cf2c0e7eeebd1564e913b0b83049c3b2bfd3062c569182f5ff",
+      "size_bytes": 737719272
+    },
+    {
+      "path": "best_model/special_tokens_map.json",
+      "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9",
+      "size_bytes": 286
+    },
+    {
+      "path": "best_model/spm.model",
+      "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd",
+      "size_bytes": 2464616
+    },
+    {
+      "path": "best_model/tokenizer.json",
+      "sha256": "b10b7a38aab2e62572ac50a805095f1fb9d7096d9a9384f5ca2d9b4457c84b33",
+      "size_bytes": 8656722
+    },
+    {
+      "path": "best_model/tokenizer_config.json",
+      "sha256": "e6c4c771911c211618a2d46488dc7e9e499f051773cd4ff4faeca6fe55fdf569",
+      "size_bytes": 1315
+    }
+  ],
+  "fine_tuning_method": "lora",
+  "merged_checkpoint": "best_model",
+  "model_name": "microsoft/deberta-v3-base",
+  "model_revision": null,
+  "modules_to_save": [
+    "classifier",
+    "pooler",
+    "score",
+    "pre_classifier"
+  ],
+  "schema_version": 1,
+  "standalone_merged_model": true
+}

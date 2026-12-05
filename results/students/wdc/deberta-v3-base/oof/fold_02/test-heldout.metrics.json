@@ -1,0 +1,57 @@
+{
+  "same_precision": 0.8035714285714286,
+  "same_recall": 0.8181818181818182,
+  "same_f1": 0.8108108108108109,
+  "different_precision": 0.9548872180451128,
+  "different_recall": 0.9505988023952096,
+  "different_f1": 0.9527381845461366,
+  "macro_precision": 0.8792293233082706,
+  "macro_recall": 0.8843903102885139,
+  "macro_f1": 0.8817744976784737,
+  "accuracy": 0.9243697478991597,
+  "tp": 135,
+  "fp": 33,
+  "tn": 635,
+  "fn": 30,
+  "total": 833,
+  "valid": 833,
+  "invalid": 0,
+  "invalid_output_rate": 0.0,
+  "predictions": "outputs/uncertainty_refinement/students/wdc/deberta-v3-base/oof/fold_02/test-heldout.predictions.jsonl",
+  "precision": "fp32",
+  "student_inference_seconds": 16.09570144303143,
+  "student_inference_rows_per_second": 51.752948012131775,
+  "student_inference_seconds_per_pair": 0.019322570759941694,
+  "evaluation_wall_seconds": 20.7226009410806,
+  "inference_device": "cuda",
+  "inference_device_name": "NVIDIA L40",
+  "inference_batch_size": 64,
+  "inference_max_input_length": 512,
+  "truncation": {
+    "pairs": 833,
+    "records": 1666,
+    "capped_values": {
+      "description": 322
+    },
+    "capped_value_share_of_records": {
+      "description": 0.19327731092436976
+    },
+    "removed_value_tokens": {
+      "description": 75960
+    },
+    "pairs_over_limit_after_caps": 0,
+    "longest_pair_after_caps": 390
+  },
+  "field_token_caps": {
+    "description": 128
+  },
+  "decision_threshold": 0.8977155983448029,
+  "decision_threshold_source": "outputs/uncertainty_refinement/students/wdc/deberta-v3-base/oof/fold_02/train/best_model/decision_threshold.json",
+  "decision_threshold_selection_metric": "validation_macro_f1",
+  "variant": "oof_deberta-v3-base_fold_02",
+  "budget": "full",
+  "split": "oof_test_heldout",
+  "student_id": "deberta-v3-base-wdc",
+  "model_name": "microsoft/deberta-v3-base",
+  "architecture": "cross_encoder"
+}

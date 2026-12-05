@@ -1,0 +1,40 @@
+{
+  "artifact_type": "wdc_qwen_oof_predictions",
+  "class_mapping": {
+    "match": 1,
+    "non_match": 0
+  },
+  "dataset_id": "wdc_products_80cc_small_100un",
+  "folds": {
+    "fold_01": {
+      "metrics_sha256": "df7c4cfdcbf6b06d165050eb66a81db818389cd7b2e03a3c7debb3c885a24a49",
+      "prediction_rows": 834,
+      "predictions_sha256": "f42983c33cc09ee16f1e479af286bb356540e0867f9971c9dc0d139923ad0d6e"
+    },
+    "fold_02": {
+      "metrics_sha256": "727852d97cd27f70c9d5acbab12abec42c132c51b5af9e1a48ccd1bc5f11e26a",
+      "prediction_rows": 833,
+      "predictions_sha256": "20fd75e37edb2c41fb4ac1935b2233e99f9ebe51c73ac44a4bc97b8c1e29d153"
+    },
+    "fold_03": {
+      "metrics_sha256": "2cab7018cbba92952b1c4794488074e3491dec95bf53c5c4a6949c315d4c9147",
+      "prediction_rows": 833,
+      "predictions_sha256": "64a3a3585535f3046289bf7dedebd8cb4c9373ba44ccac66ce904f52fc83b97a"
+    }
+  },
+  "hidden_gold_accessed": false,
+  "official_test_accessed": false,
+  "official_validation_accessed": false,
+  "output": {
+    "path": "/root/low-label-distilling-thesis/outputs/uncertainty_refinement/wdc-qwen-oof/oof_predictions.csv",
+    "sha256": "2cc04638588ed75391b90524a5163ca8b5c5c9eca9a2554b1262a20b90e59c4b"
+  },
+  "probability_column_order": [
+    "non_match_probability",
+    "match_probability"
+  ],
+  "row_count": 2500,
+  "schema_version": 1,
+  "source_fold_manifest_sha256": "6f743f0155fed2fddd989d20cfb41ea34e114ef6a9f47499096a7dda105e1158",
+  "student_id": "qwen3-reranker-0-6b"
+}

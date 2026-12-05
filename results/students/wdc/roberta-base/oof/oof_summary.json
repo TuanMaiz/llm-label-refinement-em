@@ -1,0 +1,40 @@
+{
+  "artifact_type": "wdc_qwen_oof_predictions",
+  "class_mapping": {
+    "match": 1,
+    "non_match": 0
+  },
+  "dataset_id": "wdc_products_80cc_small_100un",
+  "folds": {
+    "fold_01": {
+      "metrics_sha256": "89f1cde18993baa68bb10bf597f44def3b1b42bc7f72b4bd7dfdeecfd3126b7a",
+      "prediction_rows": 834,
+      "predictions_sha256": "0946abf50888896638870a5f9ab64723e313060767b8c07c6cb7e0c6f7918e83"
+    },
+    "fold_02": {
+      "metrics_sha256": "8ce8f82160a8ab4806fc54011cba35aca50cf20bfaa47233993fa53dd7104143",
+      "prediction_rows": 833,
+      "predictions_sha256": "992b857c6437a88d50f2659a8b68b6acfdd226583b625b2e749ee5ab02ae7530"
+    },
+    "fold_03": {
+      "metrics_sha256": "f185f08fe1d74239315b6705be82423258d5c6b714abca6e86b4cb468e12791b",
+      "prediction_rows": 833,
+      "predictions_sha256": "af549cbbe803864d5f33d45a5e085ade7b92e53f5116c5ec17419aad92d3bbcf"
+    }
+  },
+  "hidden_gold_accessed": false,
+  "official_test_accessed": false,
+  "official_validation_accessed": false,
+  "output": {
+    "path": "outputs/uncertainty_refinement/students/wdc/roberta-base/oof/oof_predictions.csv",
+    "sha256": "63bcb1a8d2cca85d15d0d302f26135a709e5d06d69df94be5b002754f28b9a5a"
+  },
+  "probability_column_order": [
+    "non_match_probability",
+    "match_probability"
+  ],
+  "row_count": 2500,
+  "schema_version": 1,
+  "source_fold_manifest_sha256": "6f743f0155fed2fddd989d20cfb41ea34e114ef6a9f47499096a7dda105e1158",
+  "student_id": "roberta-base"
+}

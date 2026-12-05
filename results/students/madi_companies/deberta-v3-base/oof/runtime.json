@@ -1,0 +1,7 @@
+{
+  "gpu": "NVIDIA L40",
+  "torch": "2.14.1+cu132",
+  "cuda": "13.2",
+  "transformers": "4.57.6",
+  "commit": "515eeb69fddb122869049bffd1af6ff9690dea7e"
+}
